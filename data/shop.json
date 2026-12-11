@@ -154,6 +154,27 @@
  "gallery": [],
  "products": [
   {
+   "id": "pmxj11ds0",
+   "added": 1797003621253,
+   "name": "Handcrafted Black Satin Ribbon Rose Bouquet",
+   "price": 3499,
+   "was": 0,
+   "cat": "new-category-2",
+   "spec": "Black 12 satin ribbon rose bouquet in wrapping with a topper",
+   "desc": "Make a bold and elegant statement with this handcrafted black satin ribbon rose bouquet. Beautifully wrapped and finished with a stylish topper.\nIncludes: Black satin ribbon roses, wrapping sheets, satin ribbon bow, and a butterfly topper.\nCustomization: Rose colors, flower count, wrapping style, and topper (Butterfly, Birthday, Anniversary, etc.) can be customized on order.",
+   "best": false,
+   "isNew": true,
+   "soldOut": false,
+   "occ": [
+    "birthday",
+    "eid",
+    "anniversary",
+    "graduation",
+    "love"
+   ],
+   "photo": "images/products/pmxj11ds0-mxj11pn7y89.jpg"
+  },
+  {
    "id": "pmxiwnsdq",
    "added": 1796993241227,
    "name": "Deep Red Satin Ribbon Rose Birthday Bouquet",
