@@ -546,21 +546,6 @@
    "sample": true
   },
   {
-   "id": "bday",
-   "cat": "hamper",
-   "name": "Birthday Bouquet with Card",
-   "spec": "9 stems · handwritten card",
-   "desc": "Nine cheerful blooms in pink, yellow and blue, with a handwritten card.",
-   "price": 2350,
-   "was": 2600,
-   "occ": [
-    "birthday"
-   ],
-   "added": 9,
-   "photo": "images/products/bday.jpg",
-   "sample": true
-  },
-  {
    "id": "choco1",
    "cat": "choco",
    "name": "Chocolate Blossom Bouquet",
