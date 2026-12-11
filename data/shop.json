@@ -1228,7 +1228,8 @@
  "cats": [
   {
    "k": "bouquet",
-   "l": "Bouquets"
+   "l": "Bouquets",
+   "hidden": false
   },
   {
    "k": "mini",
