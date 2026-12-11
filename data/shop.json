@@ -911,7 +911,8 @@
   },
   {
    "k": "nikah",
-   "l": "Nikah & bridal"
+   "l": "Nikah & bridal",
+   "hidden": false
   },
   {
    "k": "thanks",
