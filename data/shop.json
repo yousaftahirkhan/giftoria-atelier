@@ -436,17 +436,8 @@
     "love",
     "thanks"
    ],
-   "art": {
-    "kind": "bouquet",
-    "shape": "rose",
-    "colors": [
-     "#C2365F",
-     "#E05A7E",
-     "#C2365F"
-    ],
-    "wrap": "#FFFFFF"
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e73-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e74",
@@ -461,19 +452,8 @@
     "birthday",
     "love"
    ],
-   "art": {
-    "kind": "bouquet",
-    "shape": "rose",
-    "colors": [
-     "#2B2B33",
-     "#C99A2E",
-     "#2B2B33",
-     "#C99A2E",
-     "#2B2B33"
-    ],
-    "wrap": "#3A3A42"
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e74-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e75",
@@ -488,15 +468,8 @@
     "teacher",
     "thanks"
    ],
-   "art": {
-    "kind": "bouquet",
-    "shape": "rose",
-    "colors": [
-     "#E05A7E"
-    ],
-    "wrap": null
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e75-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e76",
@@ -512,21 +485,8 @@
     "love",
     "birthday"
    ],
-   "art": {
-    "kind": "bouquet",
-    "shape": "rose",
-    "colors": [
-     "#F7B5CD",
-     "#FFFFFF",
-     "#F7B5CD",
-     "#FBE3EC",
-     "#F7B5CD",
-     "#FFFFFF",
-     "#F7B5CD"
-    ],
-    "wrap": "#FBE3EC"
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e76-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e77",
@@ -541,24 +501,8 @@
     "birthday",
     "love"
    ],
-   "art": {
-    "kind": "bouquet",
-    "shape": "rose",
-    "colors": [
-     "#3B2A7A",
-     "#5B3FA8",
-     "#24245E",
-     "#7A4FC2",
-     "#3B2A7A",
-     "#24245E",
-     "#5B3FA8",
-     "#3B2A7A",
-     "#7A4FC2",
-     "#24245E"
-    ],
-    "wrap": "#2B2B33"
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e77-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e78",
@@ -574,24 +518,8 @@
     "love",
     "valentine"
    ],
-   "art": {
-    "kind": "bouquet",
-    "shape": "rose",
-    "colors": [
-     "#B0123A",
-     "#B0123A",
-     "#B0123A",
-     "#B0123A",
-     "#B0123A",
-     "#B0123A",
-     "#B0123A",
-     "#B0123A",
-     "#B0123A",
-     "#B0123A"
-    ],
-    "wrap": "#FFFFFF"
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e78-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e79",
@@ -607,26 +535,8 @@
     "valentine",
     "nikah"
    ],
-   "art": {
-    "kind": "bouquet",
-    "shape": "rose",
-    "colors": [
-     "#B0123A",
-     "#8E0E2F",
-     "#B0123A",
-     "#8E0E2F",
-     "#B0123A",
-     "#8E0E2F",
-     "#B0123A",
-     "#8E0E2F",
-     "#B0123A",
-     "#8E0E2F",
-     "#B0123A",
-     "#8E0E2F"
-    ],
-    "wrap": "#2B2B33"
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e79-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e7a",
@@ -641,21 +551,8 @@
     "nikah",
     "shaadi"
    ],
-   "art": {
-    "kind": "bouquet",
-    "shape": "rose",
-    "colors": [
-     "#FFF8E7",
-     "#E8D3A2",
-     "#FFF8E7",
-     "#FFF8E7",
-     "#E8D3A2",
-     "#FFF8E7",
-     "#FFF8E7"
-    ],
-    "wrap": "#F4ECDD"
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e7a-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e7b",
@@ -670,23 +567,8 @@
     "nikah",
     "shaadi"
    ],
-   "art": {
-    "kind": "bouquet",
-    "shape": "rose",
-    "colors": [
-     "#FFFFFF",
-     "#F7D7E0",
-     "#FFFFFF",
-     "#F7D7E0",
-     "#FFFFFF",
-     "#FFFFFF",
-     "#F7D7E0",
-     "#FFFFFF",
-     "#FFFFFF"
-    ],
-    "wrap": "#FBF5EF"
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e7b-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e7c",
@@ -700,21 +582,8 @@
    "occ": [
     "aug14"
    ],
-   "art": {
-    "kind": "bouquet",
-    "shape": "rose",
-    "colors": [
-     "#1F7A3F",
-     "#FFFFFF",
-     "#1F7A3F",
-     "#FFFFFF",
-     "#1F7A3F",
-     "#FFFFFF",
-     "#1F7A3F"
-    ],
-    "wrap": "#FFFFFF"
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e7c-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e7d",
@@ -730,21 +599,8 @@
     "birthday",
     "graduation"
    ],
-   "art": {
-    "kind": "bouquet",
-    "shape": "rose",
-    "colors": [
-     "#F28AB2",
-     "#9CC59A",
-     "#F28AB2",
-     "#9CC59A",
-     "#F28AB2",
-     "#9CC59A",
-     "#F28AB2"
-    ],
-    "wrap": "#FFFFFF"
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e7d-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e7e",
@@ -760,7 +616,8 @@
     "love",
     "thanks"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e7e-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e7f",
@@ -775,7 +632,8 @@
     "birthday",
     "graduation"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e7f-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e80",
@@ -789,15 +647,8 @@
    "occ": [
     "mothers"
    ],
-   "art": {
-    "kind": "box",
-    "colors": [
-     "#C2365F",
-     "#6B3F1D"
-    ],
-    "box": "#F4EAEC"
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e80-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e81",
@@ -811,15 +662,8 @@
    "occ": [
     "baby"
    ],
-   "art": {
-    "kind": "box",
-    "colors": [
-     "#F7B5CD",
-     "#A9D6F5"
-    ],
-    "box": "#FFFFFF"
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e81-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e82",
@@ -835,15 +679,8 @@
     "nikah",
     "anniversary"
    ],
-   "art": {
-    "kind": "bouquet",
-    "shape": "rose",
-    "colors": [
-     "#B0123A"
-    ],
-    "wrap": null
-   },
-   "draft": true
+   "photo": "images/products/d6b1c5e82-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e83",
@@ -857,7 +694,8 @@
    "occ": [
     "getwell"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e83-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e84",
@@ -871,7 +709,8 @@
    "occ": [
     "justbecause"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e84-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e85",
@@ -886,7 +725,8 @@
     "justbecause",
     "birthday"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e85-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e86",
@@ -900,7 +740,8 @@
    "occ": [
     "justbecause"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e86-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e87",
@@ -914,7 +755,8 @@
    "occ": [
     "birthday"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e87-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e88",
@@ -928,7 +770,8 @@
    "occ": [
     "birthday"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e88-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e89",
@@ -942,7 +785,8 @@
    "occ": [
     "birthday"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e89-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e8a",
@@ -973,7 +817,8 @@
     "love",
     "justbecause"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e8b-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e8c",
@@ -988,7 +833,8 @@
     "birthday",
     "anniversary"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e8c-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e8d",
@@ -1002,7 +848,8 @@
    "occ": [
     "birthday"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e8d-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e8e",
@@ -1017,7 +864,8 @@
     "justbecause",
     "baby"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e8e-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e8f",
@@ -1032,7 +880,8 @@
     "shaadi",
     "nikah"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e8f-ai.jpg",
+   "sample": true
   },
   {
    "id": "d6b1c5e90",
@@ -1047,7 +896,8 @@
     "baby",
     "mothers"
    ],
-   "draft": true
+   "photo": "images/products/d6b1c5e90-ai.jpg",
+   "sample": true
   },
   {
    "id": "k6b1c6a13",
@@ -1062,7 +912,8 @@
     "justbecause",
     "birthday"
    ],
-   "draft": true
+   "photo": "images/products/k6b1c6a13-ai.jpg",
+   "sample": true
   },
   {
    "id": "k6b1c6a14",
@@ -1078,7 +929,8 @@
     "love",
     "thanks"
    ],
-   "draft": true
+   "photo": "images/products/k6b1c6a14-ai.jpg",
+   "sample": true
   },
   {
    "id": "k6b1c6a15",
@@ -1094,7 +946,8 @@
     "love",
     "justbecause"
    ],
-   "draft": true
+   "photo": "images/products/k6b1c6a15-ai.jpg",
+   "sample": true
   },
   {
    "id": "k6b1c6a16",
@@ -1109,7 +962,8 @@
     "justbecause",
     "birthday"
    ],
-   "draft": true
+   "photo": "images/products/k6b1c6a16-ai.jpg",
+   "sample": true
   },
   {
    "id": "k6b1c6a17",
@@ -1125,7 +979,8 @@
     "anniversary",
     "valentine"
    ],
-   "draft": true
+   "photo": "images/products/k6b1c6a17-ai.jpg",
+   "sample": true
   },
   {
    "id": "k6b1c6a18",
@@ -1139,7 +994,8 @@
    "occ": [
     "graduation"
    ],
-   "draft": true
+   "photo": "images/products/k6b1c6a18-ai.jpg",
+   "sample": true
   },
   {
    "id": "k6b1c6a19",
@@ -1155,7 +1011,8 @@
     "mothers",
     "justbecause"
    ],
-   "draft": true
+   "photo": "images/products/k6b1c6a19-ai.jpg",
+   "sample": true
   }
  ],
  "occs": [
