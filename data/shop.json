@@ -154,6 +154,25 @@
  "gallery": [],
  "products": [
   {
+   "id": "pmxiwnsdq",
+   "added": 1796993241227,
+   "name": "Deep Red Satin Ribbon Rose Birthday Bouquet",
+   "price": 5249,
+   "was": 0,
+   "cat": "hair",
+   "spec": "Handcrafted bouquet of 15 satin ribbon roses with topper.",
+   "desc": "Make any occasion special with this handcrafted bouquet of 15 satin ribbon roses. Beautifully wrapped and finished with a topper, it is a lasting keepsake that never wilts.\n• Includes: 15 handmade satin ribbon roses, premium wrapping sheets, ribbon bow, and an topper.\n• Customization: Rose colors, wrapping style, flower count, and topper can be customized based on your choice or availability.",
+   "best": false,
+   "isNew": true,
+   "soldOut": false,
+   "occ": [
+    "birthday",
+    "anniversary",
+    "love"
+   ],
+   "photo": "images/products/pmxiwnsdq-mxixizpv8t1.jpg"
+  },
+  {
    "id": "pmxirw0pz",
    "added": 1796985886446,
    "name": "Customizable Bangles & Chocolates Candy Gift Tray",
@@ -232,7 +251,7 @@
   {
    "id": "pmxigf3uz",
    "added": 1796962516728,
-   "name": "Heart Shaped Rose & Ferrero Rocher Gift Box",
+   "name": "Luxury Ferrero Rocher & Satin Roses Heart Box",
    "price": 7999,
    "was": 0,
    "cat": "box",
@@ -667,7 +686,7 @@
   },
   {
    "k": "hair",
-   "l": "Hair accessories"
+   "l": "Flower Bouquet"
   },
   {
    "k": "jewel",
