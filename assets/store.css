@@ -188,7 +188,7 @@ footer button.fl:hover{opacity:1;text-decoration:underline}
 .qty .rm:hover{background:var(--blush)}
 
 /* ===== design pass: header, menu, categories, how-to, cards ===== */
-header.top{background:rgba(250,247,246,.92);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);box-shadow:0 1px 0 var(--line),0 6px 24px rgba(42,28,33,.04);border-bottom:0}
+header.top{background:rgba(250,247,246,.92);background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);box-shadow:0 1px 0 var(--line),0 6px 24px rgba(42,28,33,.04);border-bottom:0}
 .brand{display:flex;align-items:center;gap:10px;min-width:0}
 .menu-btn{display:none}
 .nav{align-items:center}
@@ -380,3 +380,12 @@ footer .logo b{font-size:32px;color:var(--bg)}
 .faq-i summary::after{content:"+";position:absolute;right:0;top:12px;font-size:22px;color:var(--rose);font-weight:400}
 .faq-i[open] summary::after{content:"−"}
 .faq-i p{margin:0 0 16px;color:var(--muted);font-size:15px;line-height:1.6}
+/* Midnight Velvet (dark theme): parts that are drawn light-on-dark in the other themes. */
+[data-look="midnight"] footer{background:#141113;color:var(--ink)}
+[data-look="midnight"] footer .logo b{color:var(--ink)}
+[data-look="midnight"] .cart-float{background:var(--rose);color:var(--rose-ink)}
+[data-look="midnight"] .cart-float .cf-n{background:var(--rose-ink);color:var(--rose)}
+[data-look="midnight"] .cart-float .cf-t{color:rgba(30,26,28,.75);border-left-color:rgba(30,26,28,.25)}
+[data-look="midnight"] .cart-float:hover{background:#E6B9C6}
+[data-look="midnight"] .placed,[data-look="midnight"] .proof-row.done{color:#261E21}
+[data-look="midnight"] .badge.best{color:#1E1A1C}

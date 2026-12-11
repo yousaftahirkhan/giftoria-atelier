@@ -207,11 +207,12 @@ function signOutNow(force) {
 $("signOut").onclick = signOutNow; $("signOut2").onclick = signOutNow;
 
 /* ---------- sections ---------- */
-const TABS = ["orders", "products", "home", "business", "pay", "access"];
+const TABS = ["orders", "products", "home", "look", "business", "pay", "access"];
 const PAGES = {
   orders: ["Orders", "Website orders arrive here on their own, with the customer's payment screenshot."],
   products: ["Products", "What customers can order: photos, prices, categories and stock."],
   home: ["Homepage", "Announcement, slides, promo banner, photos, reviews and your story."],
+  look: ["Style", "The website's colour theme and font style."],
   business: ["Business info", "Shop details, delivery areas, contact numbers and policies."],
   pay: ["Payments & delivery", "The advance, the accounts customers pay into, and cart add-ons."],
   access: ["Access", "Who can sign in to this admin, and how to hand the shop to someone else."]
@@ -842,7 +843,27 @@ function warns() {
   $("shopName").innerHTML = wordmark(S.shop.name);
 }
 $("areasBox").addEventListener("input", () => { S.shop.areas = [...new Set($("areasBox").value.split("\n").map(a => a.trim()).filter(Boolean))]; changed() });
-function fillBinds() { setTimeout(() => renderAdv(S.shop.advancePct), 0); $("areasBox").value = shopAreas(S).join("\n"); M.querySelectorAll("[data-b]").forEach(el => { const v = getPath(S, el.dataset.b); if (el.type === "checkbox") el.checked = !!v; else el.value = v == null ? "" : v }); fillThumbs(); renderSlideEd(); renderLists(); renderGalEd(); renderMenuEd(); warns() }
+function fillBinds() { setTimeout(() => renderAdv(S.shop.advancePct), 0); $("areasBox").value = shopAreas(S).join("\n"); M.querySelectorAll("[data-b]").forEach(el => { const v = getPath(S, el.dataset.b); if (el.type === "checkbox") el.checked = !!v; else el.value = v == null ? "" : v }); fillThumbs(); renderSlideEd(); renderLists(); renderGalEd(); renderMenuEd(); renderLook(); warns() }
+/* ---------- style: colour theme and font style (shop.json look) ---------- */
+const lookNow = () => ({theme: THEMES[(S.look || {}).theme] ? S.look.theme : "rose", font: FONTS[(S.look || {}).font] ? S.look.font : "classic"});
+function renderLook() {
+  const L = lookNow();
+  $("themePick").innerHTML = Object.entries(THEMES).map(([k, t]) => `<button type="button" class="look-opt" role="radio" aria-checked="${k === L.theme}" data-theme="${k}">
+    <span class="sw">${["bg", "rose", "emerald", "blush"].map(c => `<i style="background:${t.v[c]}"></i>`).join("")}</span><b>${esc(t.name)}</b><span class="sub">${esc(t.note)}</span></button>`).join("");
+  $("fontPick").innerHTML = Object.entries(FONTS).map(([k, f]) => { loadFont(k); return `<button type="button" class="look-opt" role="radio" aria-checked="${k === L.font}" data-font="${k}">
+    <span class="fs" style="font-family:${esc(f.display)};font-weight:${f.dw}">Gifts that never wilt</span><span class="fb" style="font-family:${esc(f.body)}">Handmade satin ribbon roses</span><b>${esc(f.name)}</b><span class="sub">${esc(f.pair)}</span></button>` }).join("");
+  const P = $("lookPrev"); applyLook(L, P);
+  const p = S.products.find(x => x.photo && !x.draft);
+  P.innerHTML = `<div class="lp-band">${esc(S.shop.announce || "Pay at checkout and see a photo of your order before it is sent")}</div>
+    <div class="lp-in"><div class="lp-txt"><span class="lp-eye">Handmade in ${esc(S.shop.city || "Multan")}</span><h2>Satin ribbon roses that never wilt</h2><p>Bouquets, rose boxes and gifts, made to order for every occasion.</p><span class="lp-btn">Shop now</span></div>
+    <div class="lp-card"><div class="lp-pic">${p ? `<img src="${esc(photoSrc(p.photo))}" alt="">` : drawArt()}</div><div class="lp-b"><b>${esc(p ? p.name : "Satin rose bouquet")}</b><div class="lp-row"><span>${rs(p ? p.price : 3499)}</span><span class="lp-add">Add to cart</span></div></div></div></div>`;
+}
+$("tab-look").addEventListener("click", e => {
+  const b = e.target.closest(".look-opt"); if (!b) return;
+  S.look = {...lookNow(), ...(b.dataset.theme ? {theme: b.dataset.theme} : {font: b.dataset.font})};
+  renderLook(); changed();
+});
+
 function fillThumbs() { M.querySelectorAll("[data-thumb]").forEach(el => { const v = getPath(S, el.dataset.thumb); el.innerHTML = v ? `<img src="${esc(photoSrc(v))}" alt="">` : "—" }) }
 function changed() { warns(); markDirty() }
 /* Advance setting: quick choices, and a plain sentence saying what customers will see. */
@@ -868,7 +889,7 @@ M.addEventListener("input", e => {
 M.addEventListener("change", async e => {
   const el = e.target;
   if (el.dataset.qph != null && el.files[0]) { const p = S.products[+el.dataset.qph]; toast("Preparing photo…");
-    try { p.photo = await storePhoto(el.files[0], 1200, "products/" + p.id); delete p.art; delete p.sample; renderList(); changed(); toast("Photo updated. Publish to make it live.") } catch (err) { toast(PHOTO_ERR) } el.value = ""; return }
+    try { p.photo = await storePhoto(el.files[0], 1200, "products/" + p.id); delete p.art; delete p.sample; renderList(); changed(); toast(p.draft ? "Photo added. Select Edit and tick Show on the shop to put it on the website." : "Photo updated. Publish to make it live.") } catch (err) { toast(PHOTO_ERR) } el.value = ""; return }
   if (el.dataset.ph && el.files[0]) { toast("Preparing photo…");
     try { setPath(S, el.dataset.ph, await storePhoto(el.files[0], 1400, "site/" + el.dataset.ph.replace(/\./g, "-"))); fillThumbs(); changed(); toast("Photo added. Publish to make it live.") } catch (err) { toast(PHOTO_ERR) } el.value = "" }
 });
@@ -912,13 +933,19 @@ $("galAdd").addEventListener("change", async e => {
 });
 
 /* products */
+let pFilter = "all";
 function renderList() {
   $("pCount").textContent = S.products.length;
-  $("pList").innerHTML = S.products.length ? S.products.map((p, i) => `<div class="prow"><div class="mini">${visual(p, "")}</div>
-    <div style="min-width:0"><div class="nm">${esc(p.name)}</div><div class="sub">${rs(p.price)}${p.was > p.price ? " (sale)" : ""} · ${esc(CATN[p.cat] || "")}${p.best ? " · Bestseller" : ""}${p.soldOut ? " · <b>Sold out</b>" : ""}${p.photo ? (p.sample ? ` · <span class="sample-flag">sample photo</span>` : "") : " · no photo"}</div></div>
+  const nd = S.products.filter(p => p.draft).length;
+  $("pFilter").querySelectorAll("[data-pf]").forEach(b => { const n = {all: S.products.length, live: S.products.length - nd, draft: nd}[b.dataset.pf];
+    b.textContent = {all: "All", live: "On the shop", draft: "Drafts"}[b.dataset.pf] + " (" + n + ")"; b.setAttribute("aria-pressed", String(b.dataset.pf === pFilter)) });
+  const show = p => pFilter === "all" || (pFilter === "draft") === !!p.draft;
+  $("pList").innerHTML = S.products.length ? S.products.map((p, i) => !show(p) ? "" : `<div class="prow${p.draft ? " draft" : ""}"><div class="mini">${visual(p, "")}</div>
+    <div style="min-width:0"><div class="nm">${esc(p.name)}</div><div class="sub">${rs(p.price)}${p.was > p.price ? " (sale)" : ""} · ${esc(CATN[p.cat] || "")}${p.best ? " · Bestseller" : ""}${p.draft ? ` · <span class="draft-flag">Draft, hidden from the shop</span>` : ""}${p.soldOut ? " · <b>Sold out</b>" : ""}${p.photo ? (p.sample ? ` · <span class="sample-flag">sample photo</span>` : "") : " · no photo"}</div></div>
     <div class="acts"><input class="qp" type="number" min="0" step="10" inputmode="numeric" data-qp="${i}" value="${p.price}" aria-label="Price for ${esc(p.name)}"><label class="sm">Photo<input type="file" accept="image/*" data-qph="${i}"></label><button class="sm" type="button" data-up="${i}" ${i === 0 ? "disabled" : ""} aria-label="Move up">↑</button><button class="sm" type="button" data-ed="${i}">Edit</button><button class="sm red" type="button" data-del="${i}">Delete</button></div></div>`).join("")
     : `<p class="hint">No products yet. Select "+ New product".</p>`;
 }
+$("pFilter").addEventListener("click", e => { const b = e.target.closest("[data-pf]"); if (b) { pFilter = b.dataset.pf; renderList() } });
 $("pList").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
   if (b.dataset.ed != null) openEditor(+b.dataset.ed);
@@ -934,7 +961,7 @@ function openEditor(i) {
   editId = i == null ? "p" + Date.now().toString(36) : p.id;
   $("pEdTitle").textContent = i == null ? "New product" : "Edit product";
   $("pName").value = p.name || ""; $("pPrice").value = p.price ?? ""; $("pWas").value = p.was || ""; $("pCat").value = p.cat || "bouquet";
-  $("pSpec").value = p.spec || ""; $("pDesc").value = p.desc || ""; $("pBest").checked = !!p.best; $("pIsNew").checked = !!p.isNew; $("pOut").checked = !!p.soldOut;
+  $("pSpec").value = p.spec || ""; $("pDesc").value = p.desc || ""; $("pBest").checked = !!p.best; $("pIsNew").checked = !!p.isNew; $("pOut").checked = !!p.soldOut; $("pLive").checked = !p.draft;
   $("pOcc").querySelectorAll("input").forEach(c => c.checked = (p.occ || []).includes(c.value)); $("pMsg").textContent = "";
   setDrop(p.photo ? photoSrc(p.photo) : "");
   $("pEditor").hidden = false; $("pEditor").scrollIntoView({behavior: "smooth", block: "start"}); $("pName").focus({preventScroll: true});
@@ -954,9 +981,11 @@ $("pSave").onclick = () => {
   if (!(price > 0)) { $("pMsg").textContent = "Enter a price as a number, for example 1450."; return }
   if (was && was <= price) { $("pMsg").textContent = "The original price must be higher than the current price, or left blank."; return }
   const base = editing == null ? {id: editId, added: Date.now()} : S.products[editing];
+  if ($("pLive").checked && !pending && !base.photo) { $("pMsg").textContent = "Add a photo of the finished item before showing it on the shop, or untick Show on the shop to keep it as a draft."; return }
   const p = {...base, name, price, was: was || 0, cat: $("pCat").value, spec: $("pSpec").value.trim(), desc: $("pDesc").value.trim(),
     best: $("pBest").checked, isNew: $("pIsNew").checked, soldOut: $("pOut").checked, occ: [...$("pOcc").querySelectorAll("input:checked")].map(c => c.value)};
   if (pending) { p.photo = pending; delete p.art; delete p.sample }
+  if ($("pLive").checked) delete p.draft; else p.draft = true;
   if (editing == null) S.products.unshift(p); else S.products[editing] = p;
   $("pEditor").hidden = true; editing = null; pending = null; afterP(); toast("Product saved. Publish to make it live.");
 };

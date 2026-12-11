@@ -13,7 +13,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font
 img{max-width:100%}
 [hidden]{display:none!important}
 .wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1,h2,h3{font-family:var(--display);font-weight:400;text-wrap:balance;margin:0;line-height:1.12}
+h1,h2,h3{font-family:var(--display);font-weight:var(--display-w,400);text-wrap:balance;margin:0;line-height:1.12}
 a{color:inherit}
 button{font:inherit;cursor:pointer;color:inherit}
 button:disabled{opacity:.55;cursor:default}

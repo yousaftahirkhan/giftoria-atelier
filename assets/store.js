@@ -4,6 +4,8 @@
 /* The shop's sign-in service also receives orders and saves them privately for the super admin. */
 const ORDER_API = "https://giftoria-auth.giftoria-atelier.workers.dev";
 let S = normalizeShop({});
+/* The look chosen in the admin; the last one seen is applied at once so the page does not flash the old colours. */
+try{applyLook(JSON.parse(localStorage.getItem("ga-look")||"null"))}catch(e){}
 const findP = id => S.products.find(p => p.id === id);
 $("logoArt").innerHTML = LOGO; $("logoArt2").innerHTML = LOGO;
 
@@ -481,6 +483,8 @@ function renderSchema(){
 (async()=>{
   try{
     S=normalizeShop(await (window.__shop||fetch("data/shop.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})));applyMenu(S);
+    S.products=S.products.filter(p=>!p.draft);/* drafts wait in the admin until they have a real photo */
+    applyLook(S.look);try{localStorage.setItem("ga-look",JSON.stringify(S.look||{}))}catch(e){}
   }catch(e){$("loader").hidden=true;$("loadErr").hidden=false;return}
   $("loader").hidden=true;$("app").hidden=false;
   renderAll();renderSchema();

@@ -126,3 +126,32 @@ function makeOrderNo(shopName){
   const A="23456789ABCDEFGHJKMNPQRSTUVWXYZ",r=crypto.getRandomValues(new Uint8Array(4));
   return `${ini}-${String(d.getFullYear()).slice(2)}${p(d.getMonth()+1)}${p(d.getDate())}-${Array.from(r,b=>A[b%A.length]).join("")}`;
 }
+
+/* ---------- appearance: colour theme and font style, chosen in the admin (shop.json look) ---------- */
+const THEMES = {
+  rose: {name: "Rose Classic", note: "Dusty rose and evergreen. The original look.", v: {bg: "#FAF7F6", surface: "#FFFFFF", ink: "#261E21", muted: "#6F6468", line: "#EAE2E3", rose: "#9C4F66", "rose-ink": "#FFFFFF", emerald: "#2F4F45", "emerald-ink": "#FFFFFF", blush: "#F4EAEC", gold: "#A68545", stem: "#4D7A62"}},
+  blush: {name: "Blush Pearl", note: "Softer pink with a warm gold band. Gentle and feminine.", v: {bg: "#FFF8F7", surface: "#FFFFFF", ink: "#3A2A2E", muted: "#76626A", line: "#F0E1E3", rose: "#B4566F", "rose-ink": "#FFFFFF", emerald: "#82643F", "emerald-ink": "#FFFFFF", blush: "#FBE9EC", gold: "#A68545", stem: "#6E8C6A"}},
+  ivory: {name: "Ivory Gold", note: "Bridal ivory with antique gold. Suits the wedding season.", v: {bg: "#FBF8F1", surface: "#FFFFFF", ink: "#2E2A24", muted: "#6B6357", line: "#EDE5D6", rose: "#8B6B3E", "rose-ink": "#FFFFFF", emerald: "#3B3A36", "emerald-ink": "#F3E9D6", blush: "#F4ECDD", gold: "#A68545", stem: "#6B7F5A"}},
+  midnight: {name: "Midnight Velvet", note: "Dark, with rose and gold. Suits the black rose range.", dark: true, v: {bg: "#1E1A1C", surface: "#2A2427", ink: "#F5EDEF", muted: "#BBADB2", line: "#3D3438", rose: "#D9A3B3", "rose-ink": "#1E1A1C", emerald: "#C9A96E", "emerald-ink": "#1E1A1C", blush: "#3A2F33", gold: "#C9A96E", stem: "#8DB59B"}}
+};
+const FONTS = {
+  classic: {name: "Classic", pair: "Young Serif + Figtree", display: '"Young Serif",Georgia,serif', dw: 400, body: '"Figtree",ui-sans-serif,system-ui,sans-serif', q: "family=Young+Serif&family=Figtree:wght@400;600;700;800"},
+  elegant: {name: "Elegant", pair: "Cormorant Garamond + Jost", display: '"Cormorant Garamond",Georgia,serif', dw: 600, body: '"Jost",ui-sans-serif,system-ui,sans-serif', q: "family=Cormorant+Garamond:wght@600&family=Jost:wght@400;500;600;700;800"},
+  boutique: {name: "Soft boutique", pair: "Marcellus + Mulish", display: '"Marcellus",Georgia,serif', dw: 400, body: '"Mulish",ui-sans-serif,system-ui,sans-serif', q: "family=Marcellus&family=Mulish:wght@400;600;700;800"},
+  book: {name: "Warm book", pair: "Lora + Nunito Sans", display: '"Lora",Georgia,serif', dw: 500, body: '"Nunito Sans",ui-sans-serif,system-ui,sans-serif', q: "family=Lora:wght@500&family=Nunito+Sans:wght@400;600;700;800"}
+};
+function loadFont(k) {
+  const f = FONTS[k]; if (!f || document.querySelector(`link[data-font="${k}"]`)) return;
+  const l = document.createElement("link"); l.rel = "stylesheet"; l.dataset.font = k;
+  l.href = "https://fonts.googleapis.com/css2?" + f.q + "&display=swap"; document.head.appendChild(l);
+}
+/* Sets the theme's colours and the font pair as CSS variables on el (the whole page by default). */
+function applyLook(look, el) {
+  look = look || {}; el = el || document.documentElement;
+  const t = THEMES[look.theme] || THEMES.rose, fk = FONTS[look.font] ? look.font : "classic", f = FONTS[fk];
+  for (const k in t.v) el.style.setProperty("--" + k, t.v[k]);
+  el.style.setProperty("--display", f.display); el.style.setProperty("--display-w", f.dw); el.style.setProperty("--body", f.body);
+  el.dataset.look = THEMES[look.theme] ? look.theme : "rose";
+  if (el === document.documentElement) { el.style.colorScheme = t.dark ? "dark" : "light"; const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = t.dark ? t.v.bg : t.v.emerald }
+  if (fk !== "classic") loadFont(fk);
+}
