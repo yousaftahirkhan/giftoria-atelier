@@ -159,7 +159,7 @@
    "name": "Deep Red Satin Ribbon Rose Birthday Bouquet",
    "price": 5249,
    "was": 0,
-   "cat": "hair",
+   "cat": "new-category-2",
    "spec": "Handcrafted bouquet of 15 satin ribbon roses with topper.",
    "desc": "Make any occasion special with this handcrafted bouquet of 15 satin ribbon roses. Beautifully wrapped and finished with a topper, it is a lasting keepsake that never wilts.\n• Includes: 15 handmade satin ribbon roses, premium wrapping sheets, ribbon bow, and an topper.\n• Customization: Rose colors, wrapping style, flower count, and topper can be customized based on your choice or availability.",
    "best": false,
@@ -326,6 +326,22 @@
    "photo": "images/products/pmwjf3iax-mwjf3n94u3f.jpg"
   },
   {
+   "id": "lav7",
+   "cat": "bouquet",
+   "name": "Lavender Dream",
+   "spec": "7 stems · pipe cleaner · 15 in",
+   "desc": "Seven lavender and lilac blooms in a crisp white wrap.",
+   "price": 1850,
+   "best": true,
+   "occ": [
+    "anniversary",
+    "love"
+   ],
+   "added": 11,
+   "photo": "images/products/lav7.jpg",
+   "sample": true
+  },
+  {
    "id": "pmwje4o4j",
    "added": 1794842244795,
    "name": "Sunflower Keychain",
@@ -343,38 +359,6 @@
     "graduation"
    ],
    "photo": "images/products/pmwje4o4j-mwje4v43ui5.jpg"
-  },
-  {
-   "id": "sun3",
-   "cat": "bouquet",
-   "name": "Sunflower Trio",
-   "spec": "3 stems · crochet · 13 in",
-   "desc": "Three bright crochet sunflowers in a kraft-paper wrap with jute twine.",
-   "price": 1250,
-   "was": 1500,
-   "occ": [
-    "graduation",
-    "birthday"
-   ],
-   "added": 12,
-   "photo": "images/products/sun3.jpg",
-   "sample": true
-  },
-  {
-   "id": "lav7",
-   "cat": "bouquet",
-   "name": "Lavender Dream",
-   "spec": "7 stems · pipe cleaner · 15 in",
-   "desc": "Seven lavender and lilac blooms in a crisp white wrap.",
-   "price": 1850,
-   "best": true,
-   "occ": [
-    "anniversary",
-    "love"
-   ],
-   "added": 11,
-   "photo": "images/products/lav7.jpg",
-   "sample": true
   },
   {
    "id": "rosebox",
