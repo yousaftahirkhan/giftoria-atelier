@@ -898,7 +898,8 @@
   },
   {
    "k": "valentine",
-   "l": "Valentine's Day"
+   "l": "Valentine's Day",
+   "hidden": false
   },
   {
    "k": "mothers",
