@@ -572,5 +572,35 @@
    "photo": "images/products/decor1.jpg",
    "sample": true
   }
+ ],
+ "occs": [
+  {
+   "k": "birthday",
+   "l": "Birthday"
+  },
+  {
+   "k": "eid",
+   "l": "Eid"
+  },
+  {
+   "k": "shaadi",
+   "l": "Weddings & mehndi"
+  },
+  {
+   "k": "anniversary",
+   "l": "Anniversary"
+  },
+  {
+   "k": "graduation",
+   "l": "Graduation"
+  },
+  {
+   "k": "new-occasion",
+   "l": "Snacks Gift Basket"
+  },
+  {
+   "k": "love",
+   "l": "For someone special"
+  }
  ]
 }
