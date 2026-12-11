@@ -1205,7 +1205,8 @@
   },
   {
    "k": "thanks",
-   "l": "Thank you"
+   "l": "Thank you",
+   "hidden": false
   },
   {
    "k": "baby",
