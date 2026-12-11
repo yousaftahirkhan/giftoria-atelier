@@ -905,12 +905,13 @@
    "l": "Mother's Day"
   },
   {
-   "k": "nikah",
-   "l": "Nikah & bridal"
+   "k": "getwell",
+   "l": "Get well soon",
+   "hidden": false
   },
   {
-   "k": "getwell",
-   "l": "Get well soon"
+   "k": "nikah",
+   "l": "Nikah & bridal"
   },
   {
    "k": "thanks",
@@ -964,7 +965,8 @@
   },
   {
    "k": "hair",
-   "l": "Hair accessories"
+   "l": "Hair accessories",
+   "hidden": false
   },
   {
    "k": "decor",
