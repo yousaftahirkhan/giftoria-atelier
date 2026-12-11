@@ -22,9 +22,11 @@
   "address": ""
  },
  "social": {
-  "insta": "",
-  "fb": "",
-  "tiktok": ""
+  "insta": "https://www.instagram.com/giftoriaatelier/",
+  "fb": "https://www.facebook.com/profile.php?id=61597224820835",
+  "tiktok": "https://www.tiktok.com/@giftoriaatelier",
+  "yt": "https://www.youtube.com/channel/UCTfSi28zfARAANWF1wWE1zA",
+  "x": "https://x.com/giftoriaatelier"
  },
  "pay": {
   "accounts": [

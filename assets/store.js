@@ -169,7 +169,7 @@ function renderChrome(){
   $("how3").textContent=part?`We confirm on WhatsApp, make your order by hand and send you a photo of it. Then you pay the remaining ${100-pct}%.`:"We check your payment, confirm your order on WhatsApp and make it by hand.";
   const wa="https://wa.me/"+intl(s.wa)+"?text="+encodeURIComponent("Hello! I have a question about "+(s.name||"your shop")+".");
   $("waFloat").href=wa;$("waFloat").hidden=!intl(s.wa);
-  const soc=[["insta","Instagram"],["fb","Facebook"],["tiktok","TikTok"]].filter(([k])=>safeUrl(S.social[k]));
+  const soc=[["insta","Instagram"],["fb","Facebook"],["tiktok","TikTok"],["yt","YouTube"],["x","X (Twitter)"]].filter(([k])=>safeUrl(S.social[k]));
   $("social").innerHTML=soc.map(([k,l])=>`<a href="${esc(safeUrl(S.social[k]))}" target="_blank" rel="noopener">${l}</a>`).join("")+(intl(s.wa)?`<a href="${esc(wa)}" target="_blank" rel="noopener">WhatsApp</a>`:"");
   $("footCats").innerHTML=liveCats().map(([k,l])=>`<li><button class="fl" data-goshop="${k}" data-goocc="">${l}</button></li>`).join("");
   const fc=[];if(s.wa)fc.push("WhatsApp: "+s.wa);if(s.phone)fc.push("Call: "+s.phone);if(s.email)fc.push(s.email);if(s.address)fc.push(s.address);if(s.hours)fc.push(s.hours);
@@ -465,7 +465,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"){show(null);closeMeg
 /* ---------- search engines: business details and products as structured data ----------
    Products are listed only once they have a real photo (AI sample photos are left out). */
 function renderSchema(){
-  const s=S.shop,base="https://giftoria-atelier.pages.dev/",soc=["insta","fb","tiktok"].map(k=>safeUrl(S.social[k])).filter(Boolean);
+  const s=S.shop,base="https://giftoria-atelier.pages.dev/",soc=["insta","fb","tiktok","yt","x"].map(k=>safeUrl(S.social[k])).filter(Boolean);
   const biz={"@context":"https://schema.org","@type":"Florist","@id":base+"#business","name":s.name,"url":base,"logo":base+"assets/icon-512.png","image":base+"assets/share.jpg",
     "description":s.footAbout||"","address":{"@type":"PostalAddress","addressLocality":s.city||"Multan","addressCountry":"PK",...(s.address?{"streetAddress":s.address}:{})},
     "areaServed":{"@type":"City","name":s.city||"Multan"},"currenciesAccepted":"PKR",...(payAccounts(S).length?{"paymentAccepted":payAccounts(S).map(a=>a.k).join(", ")}:{}),
