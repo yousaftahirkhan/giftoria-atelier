@@ -8,7 +8,7 @@
   "email": "",
   "hours": "",
   "address": "",
-  "footAbout": "Handcrafted pipe-cleaner and crochet flowers, made to order in Multan. Bouquets, keepsakes and gifts that never wilt.",
+  "footAbout": "Handmade satin ribbon roses, bouquets and gift boxes, made to order in Multan. Flowers that never wilt.",
   "delLocal": 250,
   "freeAbove": 5000,
   "advancePct": 100
@@ -54,7 +54,7 @@
   {
    "kicker": "Handmade in Multan",
    "title": "Flowers that never wilt",
-   "text": "Pipe-cleaner and crochet blooms, shaped by hand for every order and made to last for years.",
+   "text": "Satin ribbon roses, folded by hand for every order and made to last for years.",
    "btn": "Shop the collection",
    "occ": "",
    "photo": "",
@@ -74,12 +74,12 @@
     ],
     "wrap": "#FFFFFF"
    },
-   "ref": "pastel12"
+   "ref": "pmxiwnsdq"
   },
   {
-   "kicker": "For Eid and weddings",
-   "title": "Gajray, hampers and keepsakes",
-   "text": "Custom sets in your theme colours for mehndi, nikkah and Eid gifting.",
+   "kicker": "For mehndi and nikkah",
+   "title": "Gajray and bridal keepsakes",
+   "text": "Satin rose gajray and pearl latkans in your event colours, for mehndi, mayun and nikkah.",
    "btn": "Explore wedding gifts",
    "occ": "shaadi",
    "photo": "",
@@ -90,15 +90,15 @@
      "#F9DD8C"
     ]
    },
-   "ref": "eidbox"
+   "ref": "pmxikgutd"
   },
   {
    "kicker": "Small gifts, big smiles",
-   "title": "Keychains, clips and charms",
-   "text": "Daisy keychains, flower hair clips and bag charms. Bulk orders for giveaways are welcome.",
-   "btn": "Shop accessories",
+   "title": "Gift baskets, trays and keychains",
+   "text": "Snack baskets, Eidi trays and satin bow keychains. Bulk orders for giveaways are welcome.",
+   "btn": "Shop gift baskets",
    "occ": "",
-   "cat": "key",
+   "cat": "hamper",
    "photo": "",
    "art": {
     "kind": "keybouquet",
@@ -108,7 +108,7 @@
      "#F9DD8C"
     ]
    },
-   "ref": "hair1"
+   "ref": "pmximcdx8"
   }
  ],
  "promo": {
@@ -117,14 +117,14 @@
   "btn": "Start a custom order",
   "occ": "shaadi",
   "photo": "",
-  "ref": "gajra"
+  "ref": "pmxih83hj"
  },
  "about": {
   "title": "A studio where every flower is made by hand",
   "text": "Giftoria Atelier is a gift studio: \"atelier\" is the French word for an artist's workshop, and that is how we work. We work one stem at a time, with care for every detail.\n\nThe studio began in a single room at home, where the first bouquet was twisted from pipe cleaners and yarn.\n\nToday every bouquet, keychain and gajra is still made after you order, in the colours you choose, and delivered across Multan.",
   "sign": "",
   "photo": "",
-  "ref": "tulip1"
+  "ref": "rose1"
  },
  "policies": {
   "howto": "1. Add products to your cart and enter your delivery details.\n2. Pay the 75% advance to one of the accounts shown at checkout and upload the screenshot.\n3. Place the order. Your WhatsApp chat with us opens with your order ID; tap Send.\n4. We check your payment and confirm your order on WhatsApp.\n5. We make your order by hand and send you a photo of it.\n6. You pay the remaining 25%, and we book an inDrive rider to deliver it in Multan. You pay the rider's fare.",
@@ -148,6 +148,22 @@
   {
    "name": "Fairy lights",
    "price": 300
+  },
+  {
+   "name": "Name or initials on the ribbon",
+   "price": 200
+  },
+  {
+   "name": "Glitter finish",
+   "price": 300
+  },
+  {
+   "name": "Butterfly topper",
+   "price": 150
+  },
+  {
+   "name": "Happy Birthday topper",
+   "price": 150
   }
  ],
  "reviews": [],
@@ -159,7 +175,7 @@
    "name": "Deep Red Satin Ribbon Rose Birthday Bouquet",
    "price": 5249,
    "was": 0,
-   "cat": "new-category-2",
+   "cat": "bouquet",
    "spec": "Handcrafted bouquet of 15 satin ribbon roses with topper.",
    "desc": "Make any occasion special with this handcrafted bouquet of 15 satin ribbon roses. Beautifully wrapped and finished with a topper, it is a lasting keepsake that never wilts.\n• Includes: 15 handmade satin ribbon roses, premium wrapping sheets, ribbon bow, and an topper.\n• Customization: Rose colors, wrapping style, flower count, and topper can be customized based on your choice or availability.",
    "best": false,
@@ -216,7 +232,7 @@
    "name": "Chocolates & Snacks Gift Basket",
    "price": 2499,
    "was": 0,
-   "cat": "new-category",
+   "cat": "hamper",
    "spec": "Gift basket filled with chocolate, wafers, chips, cold drink",
    "desc": "A reusable woven gift basket filled with chocolates and snacks.\n• What's Inside: Cadbury Dairy Milk, KitKat, Divine & Novita chocolate wafers, Lay's, Kurkure, biscuits, and 2 chilled drink cans (Coca-Cola & Sprite).\n• Best For: Birthdays, anniversaries, get-well-soon wishes, and casual gifting.\n• Note: Items may vary slightly depending on availability, replaced with equal-value treats.",
    "best": true,
@@ -237,7 +253,7 @@
    "name": "Handcrafted Black Satin Ribbon Rose Bouquet",
    "price": 3499,
    "was": 0,
-   "cat": "new-category-2",
+   "cat": "bouquet",
    "spec": "Black 12 satin ribbon rose bouquet in wrapping with a topper",
    "desc": "Make a bold and elegant statement with this handcrafted black satin ribbon rose bouquet. Beautifully wrapped and finished with a stylish topper.\nIncludes: Black satin ribbon roses, wrapping sheets, satin ribbon bow, and a butterfly topper.\nCustomization: Rose colors, flower count, wrapping style, and topper (Butterfly, Birthday, Anniversary, etc.) can be customized on order.",
    "best": false,
@@ -325,25 +341,6 @@
    "photo": "images/products/pmxifuuta-mxifvcll8ci.jpg"
   },
   {
-   "id": "tulip5",
-   "cat": "bouquet",
-   "name": "Pink Tulip Bouquet",
-   "spec": "5 stems · pipe cleaner · 14 in",
-   "desc": "Five blush-pink tulips wrapped in tissue paper and tied with a satin ribbon.",
-   "price": 1450,
-   "best": true,
-   "occ": [
-    "birthday",
-    "love"
-   ],
-   "added": 13,
-   "photo": "images/products/tulip5.jpg",
-   "sample": true,
-   "was": 0,
-   "isNew": false,
-   "soldOut": true
-  },
-  {
    "id": "pmwjf3iax",
    "added": 1794844321348,
    "name": "Red Flower & Baby Blossom Bouquet",
@@ -363,38 +360,6 @@
     "love"
    ],
    "photo": "images/products/pmwjf3iax-mwjf3n94u3f.jpg"
-  },
-  {
-   "id": "lav7",
-   "cat": "bouquet",
-   "name": "Lavender Dream",
-   "spec": "7 stems · pipe cleaner · 15 in",
-   "desc": "Seven lavender and lilac blooms in a crisp white wrap.",
-   "price": 1850,
-   "best": true,
-   "occ": [
-    "anniversary",
-    "love"
-   ],
-   "added": 11,
-   "photo": "images/products/lav7.jpg",
-   "sample": true
-  },
-  {
-   "id": "pastel12",
-   "cat": "bouquet",
-   "name": "Pastel Garden Bouquet",
-   "spec": "12 stems · mixed · 17 in",
-   "desc": "Twelve pastel blooms (tulips, roses, daisies and sunflowers) in white paper with a satin bow.",
-   "price": 2800,
-   "best": true,
-   "occ": [
-    "shaadi",
-    "birthday"
-   ],
-   "added": 10,
-   "photo": "images/products/pastel12.jpg",
-   "sample": true
   },
   {
    "id": "pmwje4o4j",
@@ -454,191 +419,6 @@
    "best": false,
    "isNew": true,
    "soldOut": false
-  },
-  {
-   "id": "tulip1",
-   "cat": "mini",
-   "name": "Single Crochet Tulip",
-   "spec": "1 stem · crochet · 11 in",
-   "desc": "One crochet tulip in the colour of your choice.",
-   "price": 400,
-   "occ": [
-    "graduation"
-   ],
-   "added": 5,
-   "photo": "images/products/tulip1.jpg",
-   "sample": true
-  },
-  {
-   "id": "ksun",
-   "cat": "key",
-   "name": "Sunflower Keychain",
-   "spec": "Crochet · 6 cm",
-   "desc": "A bright crochet sunflower for your keys or bag.",
-   "price": 349,
-   "occ": [
-    "graduation"
-   ],
-   "added": 3,
-   "photo": "images/products/ksun.jpg",
-   "sample": true
-  },
-  {
-   "id": "kdaisy",
-   "cat": "key",
-   "name": "Daisy Keychain",
-   "spec": "Crochet · 6 cm",
-   "desc": "A white crochet daisy on a gold key ring.",
-   "price": 299,
-   "best": true,
-   "occ": [
-    "eid",
-    "birthday"
-   ],
-   "added": 4,
-   "photo": "images/products/kdaisy.jpg",
-   "sample": true
-  },
-  {
-   "id": "decor1",
-   "cat": "decor",
-   "name": "Car Mirror Flower Hanging",
-   "spec": "Crochet · 18 cm drop",
-   "price": 650,
-   "added": 17,
-   "occ": [
-    "eid",
-    "love"
-   ],
-   "desc": "A small cluster of crochet flowers on a satin loop, made for a car mirror, door handle or bag.",
-   "photo": "images/products/decor1.jpg",
-   "sample": true
-  },
-  {
-   "id": "kbouquet",
-   "cat": "key",
-   "name": "Mini Bouquet Keychain",
-   "spec": "3 tiny flowers · 8 cm",
-   "desc": "A tiny wrapped bouquet of three flowers on a gold key ring.",
-   "price": 499,
-   "isNew": true,
-   "occ": [
-    "birthday",
-    "eid"
-   ],
-   "added": 15,
-   "photo": "images/products/kbouquet.jpg",
-   "sample": true
-  },
-  {
-   "id": "gajra",
-   "cat": "jewel",
-   "name": "Crochet Gajra (Pair)",
-   "spec": "2 pieces · stretch fit",
-   "desc": "A pair of crochet gajray for mehndi and Eid, made in your choice of colours.",
-   "price": 650,
-   "isNew": true,
-   "occ": [
-    "shaadi",
-    "eid"
-   ],
-   "added": 16,
-   "photo": "images/products/gajra.jpg",
-   "sample": true
-  },
-  {
-   "id": "eidbox",
-   "cat": "hamper",
-   "name": "Eid Gift Hamper",
-   "spec": "Mini bouquet · 2 keychains · card",
-   "desc": "A mini bouquet, two flower keychains and an Eid card, presented in a gift box.",
-   "price": 1900,
-   "occ": [
-    "eid"
-   ],
-   "added": 8,
-   "photo": "images/products/eidbox.jpg",
-   "sample": true
-  },
-  {
-   "id": "choco1",
-   "cat": "choco",
-   "name": "Chocolate Blossom Bouquet",
-   "spec": "7 flowers · 6 chocolates",
-   "price": 2500,
-   "isNew": true,
-   "added": 22,
-   "occ": [
-    "birthday",
-    "anniversary",
-    "love"
-   ],
-   "desc": "Pastel pipe-cleaner flowers arranged with gold-wrapped chocolates and finished with a satin ribbon.",
-   "photo": "images/products/choco1.jpg",
-   "sample": true
-  },
-  {
-   "id": "pot2",
-   "cat": "pots",
-   "name": "Tulip Pot",
-   "spec": "5 tulips · ceramic pot · 9 in",
-   "price": 1150,
-   "isNew": true,
-   "added": 21,
-   "occ": [
-    "anniversary",
-    "love",
-    "graduation"
-   ],
-   "desc": "Five pipe-cleaner tulips in a white ceramic pot. A flower for the desk or shelf that never needs water.",
-   "photo": "images/products/pot2.jpg",
-   "sample": true
-  },
-  {
-   "id": "pot1",
-   "cat": "pots",
-   "name": "Crochet Succulent Trio",
-   "spec": "3 succulents · ceramic pots",
-   "price": 1350,
-   "added": 20,
-   "occ": [
-    "graduation",
-    "birthday"
-   ],
-   "desc": "Three crochet succulents in small white pots. Evergreen, easy to love and zero care.",
-   "photo": "images/products/pot1.jpg",
-   "sample": true
-  },
-  {
-   "id": "hair1",
-   "cat": "hair",
-   "name": "Daisy Hair Clips (Set of 4)",
-   "spec": "Crochet · snap clips",
-   "price": 450,
-   "isNew": true,
-   "added": 19,
-   "occ": [
-    "eid",
-    "birthday"
-   ],
-   "desc": "Four crochet daisies on snap clips in white, pink, lilac and butter yellow.",
-   "photo": "images/products/hair1.jpg",
-   "sample": true
-  },
-  {
-   "id": "hair2",
-   "cat": "hair",
-   "name": "Blossom Scrunchie",
-   "spec": "Crochet · soft elastic",
-   "price": 350,
-   "added": 18,
-   "occ": [
-    "eid",
-    "birthday"
-   ],
-   "desc": "A soft crochet scrunchie trimmed with tiny flowers. Gentle on hair and lovely on the wrist.",
-   "photo": "images/products/hair2.jpg",
-   "sample": true
   }
  ],
  "occs": [
@@ -673,52 +453,36 @@
    "l": "Bouquets"
   },
   {
+   "k": "mini",
+   "l": "Mini bouquets & single roses"
+  },
+  {
    "k": "box",
-   "l": "Flower boxes"
+   "l": "Rose boxes"
   },
   {
    "k": "choco",
-   "l": "Chocolate bouquets"
+   "l": "Chocolate & money bouquets"
   },
   {
-   "k": "mini",
-   "l": "Single stems"
-  },
-  {
-   "k": "pots",
-   "l": "Potted flowers"
-  },
-  {
-   "k": "key",
-   "l": "Keychains & charms"
-  },
-  {
-   "k": "hair",
-   "l": "F"
+   "k": "hamper",
+   "l": "Gift baskets & trays"
   },
   {
    "k": "jewel",
    "l": "Gajray & jewellery"
   },
   {
+   "k": "key",
+   "l": "Keychains"
+  },
+  {
+   "k": "hair",
+   "l": "Hair accessories"
+  },
+  {
    "k": "decor",
-   "l": "Home & car decor"
-  },
-  {
-   "k": "hamper",
-   "l": "Gift hampers"
-  },
-  {
-   "k": "new-category",
-   "l": "Snacks Gift Basket"
-  },
-  {
-   "k": "new-category-2",
-   "l": "Flower Bouquet"
-  },
-  {
-   "k": "new-category-3",
-   "l": "New category"
+   "l": "Car & home decor"
   }
  ]
 }
