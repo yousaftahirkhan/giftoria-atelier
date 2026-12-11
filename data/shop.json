@@ -154,6 +154,26 @@
  "gallery": [],
  "products": [
   {
+   "id": "pmxirw0pz",
+   "added": 1796985886446,
+   "name": "Customizable Bangles & Chocolates Candy Gift Tray",
+   "price": 1899,
+   "was": 0,
+   "cat": "hamper",
+   "spec": "Dairy Milk, Smile chocolate, Chocolate cupcake, Bangles.",
+   "desc": "Celebrate Eid with this stylish candy-wrapped gift tray—a lovely Eidi gift for your loved ones.\nWhat's Inside: Cadbury Dairy Milk, Smile chocolate, chocolate cupcake, 1 set of bangles, and greeting card.\nBest For: Eid, Chand Raat, Birthdays, and surprise gifting.\nNote: If a specific snack or color is unavailable, it will be replaced with an equal-value alternative after confirming with you.",
+   "best": true,
+   "isNew": false,
+   "soldOut": false,
+   "occ": [
+    "birthday",
+    "eid",
+    "graduation",
+    "love"
+   ],
+   "photo": "images/products/pmxirw0pz-mxisdwb00sp.jpg"
+  },
+  {
    "id": "pmximcdx8",
    "added": 1796972849456,
    "name": "Chocolates & Snacks Gift Basket",
