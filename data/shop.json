@@ -1161,7 +1161,8 @@
  "occs": [
   {
    "k": "birthday",
-   "l": "Birthday"
+   "l": "Birthday",
+   "hidden": false
   },
   {
    "k": "eid",
