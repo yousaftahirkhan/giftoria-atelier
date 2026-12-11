@@ -18,8 +18,8 @@ const persist = () => { save("gd-cart", cart); save("gd-wish", wish) };
 const F = {cat: "all", occ: "", q: "", sort: "feat"};
 
 /* ---------- page render ---------- */
-/* AI sample photos carry a visible tag until the owner replaces them with real photos. */
-const SAMPLE_TAG = `<span class="sample-tag">Sample photo</span>`;
+/* No tag on pictures; sample pictures get a quiet made-to-order note in the product details instead. */
+const SAMPLE_TAG = "";
 function refPhoto(o){if(!o)return null;if(o.photo)return{src:o.photo,sample:false};const p=o.ref&&findP(o.ref);return p&&p.photo?{src:p.photo,sample:!!p.sample}:null}
 const refImg=(o,alt,fallback,attrs)=>{const r=refPhoto(o);return r?`<img src="${esc(photoSrc(r.src))}" alt="${esc(alt)}"${attrs||""}>${r.sample?SAMPLE_TAG:""}`:fallback};
 function card(p){
@@ -209,6 +209,7 @@ function openQV(id,keep){
       <div class="prices" style="padding:0"><span class="price" style="font-size:24px">${rs(p.price)}</span>${p.was>p.price?`<span class="was">${rs(p.was)}</span>`:""}</div>
       ${p.spec?`<div class="sub" style="font-size:15px">${esc(p.spec)}</div>`:""}
       ${p.desc?`<p>${esc(p.desc)}</p>`:""}
+      ${p.photo&&p.sample?`<p class="sub" style="font-size:13px;margin:0">Made to order. The picture shows the design; your piece is handmade and may differ slightly.</p>`:""}
       ${(p.occ||[]).length?`<div class="chips">${p.occ.map(o=>`<span class="chip" style="cursor:default">${esc(OCCN[o]||o)}</span>`).join("")}</div>`:""}
       <p class="note">Each piece is handmade, so colour and size may vary slightly. Add your preferred colours in the order note.</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap">
