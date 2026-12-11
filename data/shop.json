@@ -154,6 +154,41 @@
  "gallery": [],
  "products": [
   {
+   "id": "pmxikgutd",
+   "added": 1796969300123,
+   "name": "Handcrafted Ivory Satin Rose & Pearl Latkan (Pair)",
+   "price": 3500,
+   "was": 0,
+   "cat": "jewel",
+   "spec": "Handmade satin rose gajras with pearl latkans (Pair).",
+   "desc": "Add a graceful bridal touch to your look with this handmade floral gajra pair. Crafted with soft satin ribbon roses, delicate pollens, and elegant hanging pearl strings (latkans).\n• Material: Ivory satin ribbon roses, artificial white pollens, and pearl latkans.\n• Fit: Soft satin ribbon tie that easily adjusts to any wrist size.\n• Best For: Nikah, Engagement, Bridal wear, and formal festive events",
+   "best": true,
+   "isNew": true,
+   "soldOut": false,
+   "occ": [
+    "shaadi",
+    "love"
+   ],
+   "photo": "images/products/pmxikgutd-mxikt2fy5g3.jpg"
+  },
+  {
+   "id": "pmxih83hj",
+   "added": 1796968191828,
+   "name": "Handcrafted Yellow Satin Rose Gajra (Pair)",
+   "price": 2200,
+   "was": 0,
+   "cat": "jewel",
+   "spec": "Handmade satin rose gajra accented with stamens and pollens.",
+   "desc": "Complete your festive look with this beautiful handmade floral gajra pair. Crafted with yellow satin ribbon roses, pearl stamens, and pollens.\n• Material: Satin ribbon roses, artificial stamens, and pollens.\n• Fit: Soft satin ribbon tie that easily fits any wrist size.\n• Best For: Mehndi, Mayun, Haldi, and Dholki events.\n• Includes: 1 Pair (2 Gajras).",
+   "best": true,
+   "isNew": true,
+   "soldOut": false,
+   "occ": [
+    "shaadi"
+   ],
+   "photo": "images/products/pmxih83hj-mxik7vwfqiw.jpg"
+  },
+  {
    "id": "pmxigf3uz",
    "added": 1796962516728,
    "name": "Heart Shaped Rose & Ferrero Rocher Gift Box",
