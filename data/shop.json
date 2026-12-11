@@ -686,7 +686,7 @@
   },
   {
    "k": "hair",
-   "l": "Flower Bouquet"
+   "l": "F"
   },
   {
    "k": "jewel",
@@ -703,6 +703,14 @@
   {
    "k": "new-category",
    "l": "Snacks Gift Basket"
+  },
+  {
+   "k": "new-category-2",
+   "l": "Flower Bouquet"
+  },
+  {
+   "k": "new-category-3",
+   "l": "New category"
   }
  ]
 }
