@@ -154,6 +154,24 @@
  "gallery": [],
  "products": [
   {
+   "id": "pmxjbesqc",
+   "added": 1797014294762,
+   "name": "Graduation Satin Rose Bouquet",
+   "price": 3800,
+   "was": 0,
+   "cat": "bouquet",
+   "spec": "18 satin roses finished with butterflies & a mini grad cap.",
+   "desc": "Celebrate graduation day with our Rose Bouquet. Handcrafted with 18 lasting maroon satin roses, gold butterflies, and a mini grad cap in gold-trimmed wrapping—a memorable gift that never fades.\n• Includes: 18 satin roses, gold butterflies & mini grad cap\n• Custom: Available in any color and flower count.",
+   "best": false,
+   "isNew": true,
+   "soldOut": false,
+   "occ": [
+    "graduation",
+    "love"
+   ],
+   "photo": "images/products/pmxjbesqc-mxjbf0aql8h.jpg"
+  },
+  {
    "id": "pmxj11ds0",
    "added": 1797003621253,
    "name": "Handcrafted Black Satin Ribbon Rose Bouquet",
