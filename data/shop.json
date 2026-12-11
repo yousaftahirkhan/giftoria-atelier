@@ -154,6 +154,27 @@
  "gallery": [],
  "products": [
   {
+   "id": "pmximcdx8",
+   "added": 1796972849456,
+   "name": "Chocolates & Snacks Gift Basket",
+   "price": 2499,
+   "was": 0,
+   "cat": "new-category",
+   "spec": "Gift basket filled with chocolate, wafers, chips, cold drink",
+   "desc": "A reusable woven gift basket filled with chocolates and snacks.\n• What's Inside: Cadbury Dairy Milk, KitKat, Divine & Novita chocolate wafers, Lay's, Kurkure, biscuits, and 2 chilled drink cans (Coca-Cola & Sprite).\n• Best For: Birthdays, anniversaries, get-well-soon wishes, and casual gifting.\n• Note: Items may vary slightly depending on availability, replaced with equal-value treats.",
+   "best": true,
+   "isNew": true,
+   "soldOut": false,
+   "occ": [
+    "birthday",
+    "eid",
+    "anniversary",
+    "graduation",
+    "love"
+   ],
+   "photo": "images/products/pmximcdx8-mxin8h8pwr2.jpg"
+  },
+  {
    "id": "pmxikgutd",
    "added": 1796969300123,
    "name": "Handcrafted Ivory Satin Rose & Pearl Latkan (Pair)",
@@ -595,12 +616,54 @@
    "l": "Graduation"
   },
   {
-   "k": "new-occasion",
-   "l": "Snacks Gift Basket"
-  },
-  {
    "k": "love",
    "l": "For someone special"
+  }
+ ],
+ "cats": [
+  {
+   "k": "bouquet",
+   "l": "Bouquets"
+  },
+  {
+   "k": "box",
+   "l": "Flower boxes"
+  },
+  {
+   "k": "choco",
+   "l": "Chocolate bouquets"
+  },
+  {
+   "k": "mini",
+   "l": "Single stems"
+  },
+  {
+   "k": "pots",
+   "l": "Potted flowers"
+  },
+  {
+   "k": "key",
+   "l": "Keychains & charms"
+  },
+  {
+   "k": "hair",
+   "l": "Hair accessories"
+  },
+  {
+   "k": "jewel",
+   "l": "Gajray & jewellery"
+  },
+  {
+   "k": "decor",
+   "l": "Home & car decor"
+  },
+  {
+   "k": "hamper",
+   "l": "Gift hampers"
+  },
+  {
+   "k": "new-category",
+   "l": "Snacks Gift Basket"
   }
  ]
 }
