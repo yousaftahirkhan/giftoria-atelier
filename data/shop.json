@@ -434,7 +434,9 @@
    "occ": [
     "justbecause",
     "love",
-    "thanks"
+    "thanks",
+    "sorry",
+    "friendship"
    ],
    "photo": "images/products/d6b1c5e73-ai.jpg",
    "sample": true
@@ -450,7 +452,8 @@
    "desc": "Five handmade satin ribbon roses in an elegant black and gold wrap, finished with a satin bow.",
    "occ": [
     "birthday",
-    "love"
+    "love",
+    "fathers"
    ],
    "photo": "images/products/d6b1c5e74-ai.jpg",
    "sample": true
@@ -466,7 +469,8 @@
    "desc": "A single handmade satin ribbon rose with a small thank-you tag. A lasting way to say thank you to a teacher.",
    "occ": [
     "teacher",
-    "thanks"
+    "thanks",
+    "farewell"
    ],
    "photo": "images/products/d6b1c5e75-ai.jpg",
    "sample": true
@@ -483,7 +487,9 @@
    "occ": [
     "mothers",
     "love",
-    "birthday"
+    "birthday",
+    "womens",
+    "sorry"
    ],
    "photo": "images/products/d6b1c5e76-ai.jpg",
    "sample": true
@@ -516,7 +522,8 @@
    "occ": [
     "anniversary",
     "love",
-    "valentine"
+    "valentine",
+    "engagement"
    ],
    "photo": "images/products/d6b1c5e78-ai.jpg",
    "sample": true
@@ -580,7 +587,8 @@
    "spec": "Green and white satin roses",
    "desc": "Green and white satin ribbon roses for Independence Day, wrapped with a satin bow.",
    "occ": [
-    "aug14"
+    "aug14",
+    "ramadan"
    ],
    "photo": "images/products/d6b1c5e7c-ai.jpg",
    "sample": true
@@ -597,7 +605,8 @@
    "occ": [
     "eid",
     "birthday",
-    "graduation"
+    "graduation",
+    "ramadan"
    ],
    "photo": "images/products/d6b1c5e7d-ai.jpg",
    "sample": true
@@ -614,7 +623,8 @@
    "occ": [
     "birthday",
     "love",
-    "thanks"
+    "thanks",
+    "congrats"
    ],
    "photo": "images/products/d6b1c5e7e-ai.jpg",
    "sample": true
@@ -630,7 +640,9 @@
    "desc": "A cheerful bouquet of chips, chocolates and sweets with satin ribbon rose accents.",
    "occ": [
     "birthday",
-    "graduation"
+    "graduation",
+    "congrats",
+    "farewell"
    ],
    "photo": "images/products/d6b1c5e7f-ai.jpg",
    "sample": true
@@ -660,7 +672,8 @@
    "spec": "Pink or blue satin roses in a gift box",
    "desc": "A gift box of soft pink or baby blue satin ribbon roses to welcome a new baby.",
    "occ": [
-    "baby"
+    "baby",
+    "babyshower"
    ],
    "photo": "images/products/d6b1c5e81-ai.jpg",
    "sample": true
@@ -677,7 +690,8 @@
    "occ": [
     "valentine",
     "nikah",
-    "anniversary"
+    "anniversary",
+    "engagement"
    ],
    "photo": "images/products/d6b1c5e82-ai.jpg",
    "sample": true
@@ -831,7 +845,8 @@
    "desc": "A low satin ribbon rose arrangement for the cake or dinner table, kept afterwards as home decor.",
    "occ": [
     "birthday",
-    "anniversary"
+    "anniversary",
+    "housewarming"
    ],
    "photo": "images/products/d6b1c5e8c-ai.jpg",
    "sample": true
@@ -862,7 +877,8 @@
    "desc": "Satin ribbon roses arranged on a wooden hoop for the wall, in colours of your choice.",
    "occ": [
     "justbecause",
-    "baby"
+    "baby",
+    "housewarming"
    ],
    "photo": "images/products/d6b1c5e8e-ai.jpg",
    "sample": true
@@ -894,7 +910,8 @@
    "desc": "A gift basket for a new mother with satin ribbon roses and small care treats.",
    "occ": [
     "baby",
-    "mothers"
+    "mothers",
+    "babyshower"
    ],
    "photo": "images/products/d6b1c5e90-ai.jpg",
    "sample": true
@@ -910,7 +927,8 @@
    "desc": "A small handmade satin ribbon rose on a gold key ring. A lasting little gift for bags and keys.",
    "occ": [
     "justbecause",
-    "birthday"
+    "birthday",
+    "friendship"
    ],
    "photo": "images/products/k6b1c6a13-ai.jpg",
    "sample": true
@@ -977,7 +995,8 @@
    "occ": [
     "love",
     "anniversary",
-    "valentine"
+    "valentine",
+    "friendship"
    ],
    "photo": "images/products/k6b1c6a17-ai.jpg",
    "sample": true
@@ -1013,6 +1032,306 @@
    ],
    "photo": "images/products/k6b1c6a19-ai.jpg",
    "sample": true
+  },
+  {
+   "id": "n6b1c7286",
+   "added": 1797026438167,
+   "name": "Engagement Rose Bouquet with Ring Box",
+   "price": 4800,
+   "was": 0,
+   "cat": "bouquet",
+   "spec": "Red and white satin roses · ring box topper",
+   "desc": "Red and white satin ribbon roses with a small velvet ring box set in the centre, ready for the big question.",
+   "occ": [
+    "engagement",
+    "nikah"
+   ],
+   "photo": "images/products/n6b1c7286-p2.jpg",
+   "sample": true
+  },
+  {
+   "id": "n6b1c7287",
+   "added": 1797026438168,
+   "name": "Mangni Rose Thaal",
+   "price": 4200,
+   "was": 0,
+   "cat": "decor",
+   "spec": "Decorated tray with satin roses",
+   "desc": "A decorated engagement thaal with satin ribbon roses around the edge and space for the rings in the middle.",
+   "occ": [
+    "engagement",
+    "shaadi"
+   ],
+   "photo": "images/products/n6b1c7287-p2.jpg",
+   "sample": true
+  },
+  {
+   "id": "n6b1c7288",
+   "added": 1797026438169,
+   "name": "Baby Shower Rose Basket",
+   "price": 3800,
+   "was": 0,
+   "cat": "hamper",
+   "spec": "Pink or blue satin roses with baby treats",
+   "desc": "A woven basket of soft pink or baby blue satin ribbon roses with small baby treats, for the mother-to-be.",
+   "occ": [
+    "babyshower",
+    "baby"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c7289",
+   "added": 1797026438170,
+   "name": "Baby Booties Rose Bouquet",
+   "price": 2400,
+   "was": 0,
+   "cat": "mini",
+   "spec": "Small satin roses with knitted booties",
+   "desc": "A small bouquet of pastel satin ribbon roses with a pair of tiny knitted baby booties.",
+   "occ": [
+    "babyshower",
+    "baby"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c728a",
+   "added": 1797026438171,
+   "name": "Chand Raat Bangle & Rose Tray",
+   "price": 2600,
+   "was": 0,
+   "cat": "hamper",
+   "spec": "Glass bangles with satin roses",
+   "desc": "A festive tray of colourful glass bangles and satin ribbon roses for Chand Raat.",
+   "occ": [
+    "ramadan",
+    "eid"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c728b",
+   "added": 1797026438172,
+   "name": "Crescent Moon Rose Box",
+   "price": 3400,
+   "was": 0,
+   "cat": "box",
+   "spec": "Satin roses with a gold crescent topper",
+   "desc": "A gift box of satin ribbon roses finished with a small gold crescent moon topper for Ramadan and Eid.",
+   "occ": [
+    "ramadan",
+    "eid"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c728c",
+   "added": 1797026438173,
+   "name": "Navy Rose Bouquet for Dad",
+   "price": 2800,
+   "was": 0,
+   "cat": "bouquet",
+   "spec": "Navy and white satin roses",
+   "desc": "A smart bouquet of navy and white satin ribbon roses, wrapped in grey paper.",
+   "occ": [
+    "fathers"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c728d",
+   "added": 1797026438174,
+   "name": "Father's Day Gift Basket",
+   "price": 4500,
+   "was": 0,
+   "cat": "hamper",
+   "spec": "Satin roses, snacks and a tie",
+   "desc": "A gift basket for dad with navy satin ribbon roses, snacks and a neatly rolled tie.",
+   "occ": [
+    "fathers"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c728e",
+   "added": 1797026438175,
+   "name": "Purple Rose Bouquet",
+   "price": 2200,
+   "was": 0,
+   "cat": "bouquet",
+   "spec": "Purple and lilac satin roses",
+   "desc": "A graceful bouquet of purple and lilac satin ribbon roses for the women who inspire us.",
+   "occ": [
+    "womens",
+    "justbecause"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c728f",
+   "added": 1797026438176,
+   "name": "Single Lavender Rose Gift",
+   "price": 650,
+   "was": 0,
+   "cat": "mini",
+   "spec": "One lavender satin rose",
+   "desc": "A single lavender satin ribbon rose, wrapped with a small bow. A simple, thoughtful gift.",
+   "occ": [
+    "womens",
+    "thanks"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c7290",
+   "added": 1797026438177,
+   "name": "Sunshine Yellow Rose Bouquet",
+   "price": 2800,
+   "was": 0,
+   "cat": "bouquet",
+   "spec": "Yellow satin roses",
+   "desc": "A bright bouquet of yellow satin ribbon roses to celebrate good news.",
+   "occ": [
+    "congrats",
+    "graduation",
+    "getwell"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c7291",
+   "added": 1797026438178,
+   "name": "Congratulations Rose & Chocolate Basket",
+   "price": 3600,
+   "was": 0,
+   "cat": "hamper",
+   "spec": "Satin roses with chocolates",
+   "desc": "A celebration basket of satin ribbon roses and chocolates for exams, promotions and new beginnings.",
+   "occ": [
+    "congrats",
+    "graduation"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c7292",
+   "added": 1797026438179,
+   "name": "White Rose Apology Bouquet",
+   "price": 2500,
+   "was": 0,
+   "cat": "bouquet",
+   "spec": "White and blush satin roses",
+   "desc": "A soft bouquet of white and blush satin ribbon roses to say sorry gently.",
+   "occ": [
+    "sorry"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c7293",
+   "added": 1797026438180,
+   "name": "Red Rose in Glass Dome",
+   "price": 2900,
+   "was": 0,
+   "cat": "box",
+   "spec": "One satin rose under a glass dome",
+   "desc": "A single red satin ribbon rose under a glass dome on a wooden base, a forever rose.",
+   "occ": [
+    "sorry",
+    "love",
+    "valentine"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c7294",
+   "added": 1797026438181,
+   "name": "Farewell Mixed Rose Bouquet",
+   "price": 2600,
+   "was": 0,
+   "cat": "bouquet",
+   "spec": "Mixed pastel satin roses",
+   "desc": "A bouquet of pastel satin ribbon roses to say goodbye and good luck.",
+   "occ": [
+    "farewell",
+    "thanks"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c7295",
+   "added": 1797026438182,
+   "name": "Desk Rose Pot",
+   "price": 1900,
+   "was": 0,
+   "cat": "decor",
+   "spec": "Satin roses in a small ceramic pot",
+   "desc": "Satin ribbon roses in a small white ceramic pot, made to sit on a desk or shelf.",
+   "occ": [
+    "farewell",
+    "housewarming",
+    "teacher"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c7296",
+   "added": 1797026438183,
+   "name": "Friendship Rose Duo",
+   "price": 900,
+   "was": 0,
+   "cat": "mini",
+   "spec": "Two yellow satin roses",
+   "desc": "Two yellow satin ribbon roses tied together, one for you and one for your friend.",
+   "occ": [
+    "friendship"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c7297",
+   "added": 1797026438184,
+   "name": "Friendship Keychain Pair",
+   "price": 699,
+   "was": 0,
+   "cat": "key",
+   "spec": "Two matching satin rose keychains",
+   "desc": "A matching pair of yellow satin ribbon rose keychains for best friends.",
+   "occ": [
+    "friendship"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c7298",
+   "added": 1797026438185,
+   "name": "Satin Rose Vase Arrangement",
+   "price": 3200,
+   "was": 0,
+   "cat": "decor",
+   "spec": "Satin roses in a glass vase",
+   "desc": "A lasting arrangement of blush and ivory satin ribbon roses in a clear glass vase.",
+   "occ": [
+    "housewarming",
+    "mothers"
+   ],
+   "draft": true
+  },
+  {
+   "id": "n6b1c7299",
+   "added": 1797026438186,
+   "name": "Rose Door Wreath",
+   "price": 3500,
+   "was": 0,
+   "cat": "decor",
+   "spec": "Satin rose wreath for the door",
+   "desc": "A round wreath of satin ribbon roses and green leaves to welcome guests home.",
+   "occ": [
+    "housewarming",
+    "eid"
+   ],
+   "draft": true
   }
  ],
  "occs": [
@@ -1081,6 +1400,46 @@
    "k": "aug14",
    "l": "14 August",
    "hidden": false
+  },
+  {
+   "k": "engagement",
+   "l": "Engagement"
+  },
+  {
+   "k": "babyshower",
+   "l": "Baby shower"
+  },
+  {
+   "k": "ramadan",
+   "l": "Ramadan & Chand Raat"
+  },
+  {
+   "k": "fathers",
+   "l": "Father's Day"
+  },
+  {
+   "k": "womens",
+   "l": "Women's Day"
+  },
+  {
+   "k": "congrats",
+   "l": "Congratulations"
+  },
+  {
+   "k": "sorry",
+   "l": "Say sorry"
+  },
+  {
+   "k": "farewell",
+   "l": "Farewell"
+  },
+  {
+   "k": "friendship",
+   "l": "Friendship Day"
+  },
+  {
+   "k": "housewarming",
+   "l": "Housewarming"
   }
  ],
  "cats": [
