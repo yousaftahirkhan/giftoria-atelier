@@ -683,18 +683,19 @@
   {
    "id": "d6b1c5e81",
    "added": 1797021299211,
-   "name": "New Baby Rose Box",
-   "price": 3200,
+   "name": "Blue Newborn Essentials & Teddy Basket",
+   "price": 4500,
    "was": 0,
-   "cat": "box",
-   "spec": "Pink or blue satin roses in a gift box",
-   "desc": "A gift box of soft pink or baby blue satin ribbon roses to welcome a new baby.",
+   "cat": "new-category",
+   "spec": "Newborn baby care basket with teddy",
+   "desc": "Welcome a precious new arrival with this charming woven gift basket finished in royal blue satin ribbons, gold trim, and a star foil balloon. Curated with trusted Nexton and Shield baby care essentials alongside a plush teddy bear, this hamper is fully customizable—we can tailor the color theme (pink, blue, or neutral), add the baby’s name, or adjust items to match your budget.",
    "occ": [
-    "baby",
-    "babyshower"
+    "baby"
    ],
-   "photo": "images/products/d6b1c5e81-ai.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e81-mxks0x08ta3.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e82",
@@ -717,17 +718,19 @@
   {
    "id": "d6b1c5e83",
    "added": 1797021299213,
-   "name": "Get Well Soon Basket",
-   "price": 2900,
+   "name": "Teddy & Diaper Bouquet",
+   "price": 7999,
    "was": 0,
-   "cat": "hamper",
-   "spec": "Satin roses, juices and a card",
-   "desc": "A small basket of satin ribbon roses, juices and a get-well card. Flowers that stay fresh in any room.",
+   "cat": "bouquet",
+   "spec": "50 Rolled diaper bouquet with teddy",
+   "desc": "Celebrate a newborn arrival with this adorable handcrafted diaper bouquet wrapped in pastel sky-blue paper and a white \"OH BABY!\" ribbon. Arranged with neatly rolled newborn diapers, a soft blue teddy bear, mini baby sneakers, cute duck bath toys, and a pacifier, this practical yet memorable gift is fully customizable in pink, blue, or neutral themes to match your budget.",
    "occ": [
-    "getwell"
+    "baby"
    ],
-   "photo": "images/products/d6b1c5e83-ai.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e83-mxks8dnok6p.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e84",
@@ -1515,6 +1518,10 @@
    "k": "decor",
    "l": "Car & home decor",
    "hidden": false
+  },
+  {
+   "k": "new-category",
+   "l": "Gift Hampers"
   }
  ],
  "look": {
