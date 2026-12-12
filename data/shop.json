@@ -729,7 +729,7 @@
    ],
    "photo": "images/products/d6b1c5e83-mxks8dnok6p.jpg",
    "best": false,
-   "isNew": false,
+   "isNew": true,
    "soldOut": false
   },
   {
@@ -799,17 +799,21 @@
   {
    "id": "d6b1c5e88",
    "added": 1797021299218,
-   "name": "Happy Birthday Rose Box",
-   "price": 2900,
+   "name": "Crimson & Blush Luxe Birthday Basket",
+   "price": 11950,
    "was": 0,
-   "cat": "box",
-   "spec": "Satin roses with a Happy Birthday topper",
-   "desc": "A gift box of satin ribbon roses finished with a Happy Birthday topper.",
+   "cat": "hamper",
+   "spec": "J. Uroosa, crossbody bag, bangles, Lindt, Pringles.",
+   "desc": "Celebrate her birthday with this handcrafted wooden gift basket draped in dotted white tulle and maroon-and-pink satin roses. Curated with J. Uroosa perfume, a crossbody bag, pearl bangles, Lindt dark chocolate, and Pringles, it is fully customizable—swap items, choose your fragrance or colors, and tailor it to your budget.",
    "occ": [
-    "birthday"
+    "birthday",
+    "love",
+    "womens"
    ],
-   "photo": "images/products/d6b1c5e88-ai.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e88-mxkswopzgrp.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e89",
