@@ -194,7 +194,7 @@
    "id": "pmxjbesqc",
    "added": 1797014294762,
    "name": "Graduation Satin Rose Bouquet",
-   "price": 3800,
+   "price": 3950,
    "was": 0,
    "cat": "bouquet",
    "spec": "18 satin roses finished with butterflies & a mini grad cap.",
@@ -425,55 +425,65 @@
   {
    "id": "d6b1c5e73",
    "added": 1797021299197,
-   "name": "Three-Rose Mini Bouquet",
-   "price": 1050,
+   "name": "Love Trio Satin Rose Bouquet",
+   "price": 1250,
    "was": 0,
    "cat": "mini",
-   "spec": "3 satin ribbon roses in a wrapped cone",
-   "desc": "A small, sweet bouquet of three handmade satin ribbon roses, wrapped and finished with a bow. A thoughtful gift for any day.",
+   "spec": "Handcrafted red satin roses with golden butterfly.",
+   "desc": "Handcrafted to last forever, the Love Trio Satin Rose Bouquet features three rich red satin roses paired with a bold \"LOVE\" card topper and a delicate golden butterfly. Elegantly wrapped in modern heart-print paper and finished with a matching maroon satin bow, it makes a timeless, charming gift for anniversaries, birthdays, or romantic surprises.",
    "occ": [
-    "justbecause",
+    "anniversary",
     "love",
     "thanks",
+    "justbecause",
+    "engagement",
     "sorry",
     "friendship"
    ],
-   "photo": "images/products/d6b1c5e73-ai.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e73-mxk5xc0rb0e.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e74",
    "added": 1797021299198,
-   "name": "Black & Gold Five-Rose Bouquet",
-   "price": 1550,
+   "name": "Black Satin Rose Bouquet",
+   "price": 2250,
    "was": 0,
    "cat": "mini",
-   "spec": "5 satin roses · black and gold wrap",
-   "desc": "Five handmade satin ribbon roses in an elegant black and gold wrap, finished with a satin bow.",
+   "spec": "7 black glitter satin roses with silver butterfly.",
+   "desc": "Make a bold statement with this handcrafted bouquet featuring six shimmering black satin roses, wrapped in crisp white translucent sheets with sleek black borders and accented by a delicate silver filigree butterfly. An everlasting keepsake for birthdays, anniversaries, or monochrome aesthetic lovers.",
    "occ": [
     "birthday",
+    "anniversary",
+    "graduation",
     "love",
     "fathers"
    ],
-   "photo": "images/products/d6b1c5e74-ai.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e74-mxk6nspkxe9.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e75",
    "added": 1797021299199,
    "name": "Teacher's Thank-You Rose",
-   "price": 800,
+   "price": 600,
    "was": 0,
    "cat": "mini",
    "spec": "Single satin rose with a thank-you tag",
    "desc": "A single handmade satin ribbon rose with a small thank-you tag. A lasting way to say thank you to a teacher.",
    "occ": [
-    "teacher",
     "thanks",
+    "teacher",
     "farewell"
    ],
-   "photo": "images/products/d6b1c5e75-ai.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e75-mxk77ddbaws.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e76",
@@ -926,12 +936,14 @@
    "spec": "Single satin ribbon rose · gold ring",
    "desc": "A small handmade satin ribbon rose on a gold key ring. A lasting little gift for bags and keys.",
    "occ": [
-    "justbecause",
     "birthday",
+    "justbecause",
     "friendship"
    ],
-   "photo": "images/products/k6b1c6a13-ai.jpg",
-   "sample": true
+   "photo": "images/products/k6b1c6a13-mxk5nz9m0yi.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "k6b1c6a14",
