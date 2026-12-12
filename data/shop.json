@@ -747,18 +747,21 @@
   {
    "id": "d6b1c5e85",
    "added": 1797021299215,
-   "name": "Satin Rose Scrunchie Trio",
-   "price": 750,
+   "name": "Satin Tulip Scrunchie Trio",
+   "price": 850,
    "was": 0,
    "cat": "hair",
-   "spec": "3 satin scrunchies with rose detail",
-   "desc": "Three soft satin scrunchies, each with a small ribbon rose.",
+   "spec": "Satin tulip scrunchies and bow",
+   "desc": "Upgrade your hair styling with the handcrafted Satin Trio Tulip Scrunchies set. Crafted from smooth, glossy crimson satin, this 3-piece bundle includes a classic plush scrunchie, a tulip-tassel scrunchie with green stems, and a matching tulip hair bow—gentle on hair and effortless for everyday ponytails, buns, and half-up looks.",
    "occ": [
-    "justbecause",
-    "birthday"
+    "birthday",
+    "eid",
+    "justbecause"
    ],
-   "photo": "images/products/d6b1c5e85-ai.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e85-mxkr19ml8zz.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e86",
@@ -960,15 +963,17 @@
    "price": 550,
    "was": 0,
    "cat": "key",
-   "spec": "Three tiny satin roses in a wrapped cone",
-   "desc": "A tiny wrapped bouquet of three satin ribbon roses on a key ring.",
+   "spec": "Tiny satin roses in a wrapped cone",
+   "desc": "A tiny wrapped bouquet of satin ribbon roses on a key ring.",
    "occ": [
     "birthday",
     "love",
     "thanks"
    ],
-   "photo": "images/products/k6b1c6a14-ai.jpg",
-   "sample": true
+   "photo": "images/products/k6b1c6a14-mxko56sg3m5.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "k6b1c6a15",
@@ -1072,18 +1077,20 @@
   {
    "id": "n6b1c7287",
    "added": 1797026438168,
-   "name": "Mangni Rose Thaal",
+   "name": "Pearl Engagement Ring Tray",
    "price": 4200,
    "was": 0,
    "cat": "decor",
-   "spec": "Decorated tray with satin roses",
-   "desc": "A decorated engagement thaal with satin ribbon roses around the edge and space for the rings in the middle.",
+   "spec": "Custom mirror tray with pearls, roses, boxes.",
+   "desc": "A handcrafted round mirror engagement ring tray decorated with an ivory pearl and rhinestone border, crimson satin roses, and two velvet ring boxes. Personalized with the couple’s names and date in gold lettering, it makes an elegant centerpiece and lasting keepsake for your ring ceremony.",
    "occ": [
-    "engagement",
-    "shaadi"
+    "shaadi",
+    "engagement"
    ],
-   "photo": "images/products/n6b1c7287-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7287-mxkp1ohuc3u.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c7288",
