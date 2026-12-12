@@ -488,21 +488,25 @@
   {
    "id": "d6b1c5e76",
    "added": 1797021299200,
-   "name": "Blush Seven-Rose Bouquet with Pearls",
-   "price": 2250,
+   "name": "Blush Pearl Satin Rose Bouquet",
+   "price": 2550,
    "was": 0,
    "cat": "bouquet",
-   "spec": "7 blush and white satin roses · pearl sprays",
-   "desc": "Seven blush and white satin ribbon roses with pearl sprays, softly wrapped. A gentle gift for mothers and loved ones.",
+   "spec": "8 pastel pink satin roses with pearl centers.",
+   "desc": "Delight someone special with this handcrafted bouquet featuring eight soft pastel pink satin roses, each finished with a delicate white pearl center. Wrapped in luxury white and gold-veined marble paper and tied with a matching pink satin bow, it makes an everlasting gift for birthdays, anniversaries, or romantic surprises.",
    "occ": [
-    "mothers",
-    "love",
     "birthday",
+    "anniversary",
+    "love",
+    "mothers",
     "womens",
-    "sorry"
+    "sorry",
+    "friendship"
    ],
-   "photo": "images/products/d6b1c5e76-ai.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e76-mxk8ota061g.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e77",
@@ -541,19 +545,21 @@
   {
    "id": "d6b1c5e79",
    "added": 1797021299203,
-   "name": "50-Rose Luxury Bouquet",
-   "price": 13000,
+   "name": "Luxury Love Satin Rose Bouquet",
+   "price": 14999,
    "was": 0,
    "cat": "bouquet",
-   "spec": "50 satin roses · names in gold",
-   "desc": "A grand bouquet of fifty handmade satin ribbon roses with names finished in gold. Please order at least 10 days ahead.",
+   "spec": "50 shimmering red satin roses in luxury black wrap.",
+   "desc": "Celebrate your love with this breathtaking dome bouquet of forty handcrafted crimson glitter satin roses, framed in sleek translucent black sheets with bold black borders. Designed as an everlasting keepsake, this grand arrangement makes an unforgettable gift for anniversaries, proposals, birthdays, or romantic surprises.",
    "occ": [
     "anniversary",
     "valentine",
     "nikah"
    ],
-   "photo": "images/products/d6b1c5e79-ai.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e79-mxk98bz6eaf.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e7a",
