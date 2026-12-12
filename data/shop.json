@@ -212,7 +212,7 @@
    "id": "pmxirw0pz",
    "added": 1796985886446,
    "name": "Customizable Bangles & Chocolates Candy Gift Tray",
-   "price": 1899,
+   "price": 1999,
    "was": 0,
    "cat": "hamper",
    "spec": "Dairy Milk, Smile chocolate, Chocolate cupcake, Bangles.",
@@ -652,16 +652,18 @@
    "price": 2500,
    "was": 0,
    "cat": "choco",
-   "spec": "Chips, chocolates and sweets",
-   "desc": "A cheerful bouquet of chips, chocolates and sweets with satin ribbon rose accents.",
+   "spec": "Dairy Milk chocolates, Lay's Wavy, Cake Up, and Satin Rose",
+   "desc": "Wrapped in sleek matte black sheets and finished with a satin ribbon, this arrangement combines three everlasting crimson satin roses with a curated selection of sweet and savory treats",
    "occ": [
     "birthday",
     "graduation",
     "congrats",
     "farewell"
    ],
-   "photo": "images/products/d6b1c5e7f-ai.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e7f-mxkf26ttveo.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e80",
