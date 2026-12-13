@@ -511,18 +511,20 @@
   {
    "id": "d6b1c5e77",
    "added": 1797021299201,
-   "name": "Galaxy Glitter Bouquet",
-   "price": 3000,
+   "name": "Spidey Pipe Cleaner Tulip & Lily Bouquet",
+   "price": 3599,
    "was": 0,
    "cat": "bouquet",
-   "spec": "10 galaxy glitter satin roses",
-   "desc": "Ten satin ribbon roses finished in deep galaxy glitter, wrapped with a layered satin bow.",
+   "spec": "Handcrafted Spider-Man pipe cleaner tulips and lilies.",
+   "desc": "Surprise the superhero fan in your life with the Crimson Spidey Pipe Cleaner Tulip & Lily Bouquet. Handcrafted with 10 Spider-Man-inspired deep red tulips and 2 plush lilies made from fuzzy chenille stems, wrapped in matte black and burgundy sheets. Fully customizable in flower count, theme, and wrapping colors—an everlasting keepsake for  birthdays, anniversaries, or special surprises.",
    "occ": [
     "birthday",
     "love"
    ],
-   "photo": "images/products/d6b1c5e77-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e77-mxm2v0fpv45.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e78",
@@ -900,17 +902,24 @@
   {
    "id": "d6b1c5e8d",
    "added": 1797021299223,
-   "name": "Kids' Birthday Candy Basket",
-   "price": 1800,
+   "name": "White Satin Rose & Bounty Heart Chocolate Cake",
+   "price": 9850,
    "was": 0,
-   "cat": "hamper",
-   "spec": "Sweets with small satin roses",
-   "desc": "A small basket of sweets and candy with small satin ribbon roses, sized for children's birthdays.",
+   "cat": "choco",
+   "spec": "Heart-shaped Bounty chocolate cake with white satin roses.",
+   "desc": "Delight coconut and chocolate lovers with the White Rose & Bounty Heart Chocolate Cake. Handcrafted in a heart shape wrapped with 16–18 Bounty chocolate bars, topped with 16–18 everlasting white satin roses, and tied with a royal blue satin ribbon bow. Fully customizable—swap Bounty for Dairy Milk, KitKat, or Snickers, or change the rose and ribbon colors to match your theme and budget.",
    "occ": [
-    "birthday"
+    "birthday",
+    "graduation",
+    "teacher",
+    "babyshower",
+    "congrats",
+    "friendship"
    ],
-   "photo": "images/products/d6b1c5e8d-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e8d-mxm3sekbj2r.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e8e",
@@ -1086,18 +1095,21 @@
   {
    "id": "n6b1c7286",
    "added": 1797026438167,
-   "name": "Engagement Rose Bouquet with Ring Box",
-   "price": 4800,
+   "name": "Heart Glitter Rose Bouquet",
+   "price": 7799,
    "was": 0,
    "cat": "bouquet",
-   "spec": "Red and white satin roses · ring box topper",
-   "desc": "Red and white satin ribbon roses with a small velvet ring box set in the centre, ready for the big question.",
+   "spec": "Heart-shaped crimson glitter roses with mini crown.",
+   "desc": "Make a grand romantic statement with the Royal Crimson Heart Glitter Rose Bouquet. Handcrafted with sparkling crimson glitter satin roses arranged in a heart shape, crowned with a delicate silver pearl mini tiara, and framed in voluminous white pleated wrapping with a red satin bow. Fully customizable in rose count, colors, and add-ons—a breathtaking keepsake for anniversaries, proposals, birthday",
    "occ": [
-    "engagement",
-    "nikah"
+    "anniversary",
+    "love",
+    "valentine"
    ],
-   "photo": "images/products/n6b1c7286-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7286-mxm3enrh2mt.jpg",
+   "best": false,
+   "isNew": true,
+   "soldOut": false
   },
   {
    "id": "n6b1c7287",
@@ -1270,18 +1282,22 @@
   {
    "id": "n6b1c7291",
    "added": 1797026438178,
-   "name": "Congratulations Rose & Chocolate Basket",
-   "price": 3600,
+   "name": "Black Men's Outfit & Perfume Hamper",
+   "price": 10950,
    "was": 0,
-   "cat": "hamper",
-   "spec": "Satin roses with chocolates",
-   "desc": "A celebration basket of satin ribbon roses and chocolates for exams, promotions and new beginnings.",
+   "cat": "new-category",
+   "spec": "Men's wooden hamper with shirt, perfume, snacks.",
+   "desc": "Make a lasting impression with the Black & Gold Men's Outfit & Perfume Hamper by Giftoria Atelier. Arranged in a handcrafted wooden basket wrapped in gold-speckled black net with black and ivory satin roses, it features an Outfitters casual shirt, a signature men's perfume, Snickers chocolates, and assorted snacks. Fully customizable—tailor the apparel size, perfume, or snacks to fit your budget a",
    "occ": [
-    "congrats",
-    "graduation"
+    "eid",
+    "graduation",
+    "love",
+    "congrats"
    ],
-   "photo": "images/products/n6b1c7291-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7291-mxm2os606xb.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c7292",
