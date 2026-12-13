@@ -747,17 +747,21 @@
   {
    "id": "d6b1c5e84",
    "added": 1797021299214,
-   "name": "Satin Rose Hair Clip Set",
-   "price": 650,
+   "name": "Satin Rose & Pearl Gajra Bracelet Pair",
+   "price": 1299,
    "was": 0,
    "cat": "hair",
-   "spec": "Set of satin rose hair clips",
-   "desc": "A set of hair clips finished with small handmade satin ribbon roses.",
+   "spec": "Handcrafted maroon satin rose pearl gajra bracelets.",
+   "desc": "Handcrafted Crimson Satin Rose & Pearl Gajra Bracelet Pair by Giftoria Atelier, featuring maroon satin roses and gold buds on stretchable pearl bands. Reusable, lightweight, and customizable in any color for brides, bridesmaids, Mehndi, Nikkah, and Eid.",
    "occ": [
+    "shaadi",
+    "nikah",
     "justbecause"
    ],
-   "photo": "images/products/d6b1c5e84-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e84-mxm4k9rfk4r.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e85",
@@ -957,19 +961,27 @@
   {
    "id": "d6b1c5e90",
    "added": 1797021299226,
-   "name": "New Mother Gift Basket",
-   "price": 4200,
+   "name": "Purple Dairy Milk Chocolate Bouquet",
+   "price": 4499,
    "was": 0,
-   "cat": "hamper",
-   "spec": "Satin roses with care treats for mother",
-   "desc": "A gift basket for a new mother with satin ribbon roses and small care treats.",
+   "cat": "choco",
+   "spec": "Handcrafted 16–18 bar Dairy Milk chocolate bouquet.",
+   "desc": "Sweeten their celebration with the Royal Purple Dairy Milk Chocolate Bouquet by Giftoria Atelier. Handcrafted with 16 to 18 Cadbury Dairy Milk chocolate bars wrapped in rich purple tissue and white gold-trimmed sheets with a lavender satin bow. Fully customizable in chocolate count, bar sizes, and wrapping colors—an irresistible gift for birthdays, anniversaries, Eid, or special surprises.",
    "occ": [
-    "baby",
+    "birthday",
+    "anniversary",
+    "love",
     "mothers",
-    "babyshower"
+    "baby",
+    "teacher",
+    "babyshower",
+    "farewell",
+    "friendship"
    ],
-   "photo": "images/products/d6b1c5e90-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e90-mxm5deuno7d.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "k6b1c6a13",
@@ -1372,17 +1384,20 @@
   {
    "id": "n6b1c7296",
    "added": 1797026438183,
-   "name": "Friendship Rose Duo",
-   "price": 900,
+   "name": "Mini Satin Rose Bouquet Keychain / Bag Charm",
+   "price": 550,
    "was": 0,
    "cat": "mini",
-   "spec": "Two yellow satin roses",
-   "desc": "Two yellow satin ribbon roses tied together, one for you and one for your friend.",
+   "spec": "Handcrafted satin rose mini bouquet keychain.",
+   "desc": "Add an everlasting floral touch to your bag or keys with the Teal & White Mini Satin Rose Bouquet Keychain by Giftoria Atelier. Handcrafted with 7 mini satin roses, gold-trimmed wrapping, and a sturdy gold keyring—customizable in any color.\nSingle Keychain (1 Piece): PKR 550\nMatching Pair (Set of 2 — As Pictured): PKR 1,050 (or PKR 1,100).",
    "occ": [
+    "justbecause",
     "friendship"
    ],
-   "photo": "images/products/n6b1c7296-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7296-mxm55s9y5xf.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c7297",
@@ -1418,18 +1433,20 @@
   {
    "id": "n6b1c7299",
    "added": 1797026438186,
-   "name": "Rose Door Wreath",
-   "price": 3500,
+   "name": "Blush Pink Satin Rose Door & Wall Wreath",
+   "price": 3550,
    "was": 0,
    "cat": "decor",
-   "spec": "Satin rose wreath for the door",
-   "desc": "A round wreath of satin ribbon roses and green leaves to welcome guests home.",
+   "spec": "Handcrafted blush pink satin rose door wreath.",
+   "desc": "Handcrafted Blush Pink Satin Rose Door & Wall Wreath by Giftoria Atelier, featuring 9 pastel pink satin roses, folded olive leaves, and a pink satin bow. Everlasting, ready to hang, and customizable in any color or size for home decor, bridal rooms, and gifts.",
    "occ": [
-    "housewarming",
-    "eid"
+    "eid",
+    "housewarming"
    ],
-   "photo": "images/products/n6b1c7299-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7299-mxm4xzhtt57.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   }
  ],
  "occs": [
