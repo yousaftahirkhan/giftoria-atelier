@@ -527,20 +527,22 @@
   {
    "id": "d6b1c5e78",
    "added": 1797021299202,
-   "name": "24-Rose Name Bouquet",
+   "name": "Royal Crimson Glitter Rose Bouquet",
    "price": 5200,
    "was": 0,
    "cat": "bouquet",
-   "spec": "24 satin roses · name on ribbon",
-   "desc": "Twenty-four handmade satin ribbon roses with a name or short message on the ribbon.",
+   "spec": "Sparkling crimson glitter roses with mini crown",
+   "desc": "Make an unforgettable romantic statement with this handcrafted bouquet of deep crimson glitter roses, topped with a sparkling silver mini tiara crown. Styled with a crisp white \"I LOVE YOU\" backdrop, pleated inner detailing, clean white wrapping sheets, and a smooth maroon satin ribbon bow, these shimmering roses never wilt—making them a timeless keepsake for anniversaries, proposals, valentine's.",
    "occ": [
     "anniversary",
     "love",
     "valentine",
     "engagement"
    ],
-   "photo": "images/products/d6b1c5e78-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e78-mxlj5dws0hk.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e79",
@@ -580,18 +582,20 @@
   {
    "id": "d6b1c5e7b",
    "added": 1797021299205,
-   "name": "Bridal Bouquet with Pearls",
-   "price": 6500,
+   "name": "Pearl Satin Bridal Bouquet",
+   "price": 6499,
    "was": 0,
    "cat": "bouquet",
-   "spec": "Hand-tied satin roses · pearl detail",
-   "desc": "A hand-tied bridal bouquet of satin ribbon roses with pearl detailing, in the bride's chosen colours.",
+   "spec": "Handcrafted pearl ivory satin bridal bouquet",
+   "desc": "Celebrate your Nikah or wedding day with this handcrafted pearl-ivory satin rose bouquet, accented with delicate pearls, ribbon loops, and a satin bow handle—an everlasting keepsake that never fades.\n• Customization: Rose, pearl, and ribbon colors can be customized to match your outfit.\n• Optional Add-On: Matching satin & pearl Groom Pocket Pin available on request (+PKR 499).",
    "occ": [
-    "nikah",
-    "shaadi"
+    "shaadi",
+    "nikah"
    ],
-   "photo": "images/products/d6b1c5e7b-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e7b-mxljkfjl9wr.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e7c",
