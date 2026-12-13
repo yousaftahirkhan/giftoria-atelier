@@ -1314,17 +1314,26 @@
   {
    "id": "n6b1c7292",
    "added": 1797026438179,
-   "name": "White Rose Apology Bouquet",
-   "price": 2500,
+   "name": "Dairy Milk Bubbly Chocolate Bouquet",
+   "price": 4799,
    "was": 0,
    "cat": "bouquet",
-   "spec": "White and blush satin roses",
-   "desc": "A soft bouquet of white and blush satin ribbon roses to say sorry gently.",
+   "spec": "Handcrafted 12-bar Dairy Milk Bubbly chocolate bouquet.",
+   "desc": "Indulge their sweet cravings with the Midnight Gold Dairy Milk Bubbly Chocolate Bouquet. Handcrafted with 12 Cadbury Dairy Milk Bubbly bars, accented with a 3D gold butterfly, and wrapped in black gold-floral sheets with a crimson satin ribbon bow. Fully customizable in chocolate count, bar sizes, and wrapping colors—a striking gift for birthdays, anniversaries, or special surprises.",
    "occ": [
-    "sorry"
+    "birthday",
+    "graduation",
+    "love",
+    "thanks",
+    "teacher",
+    "congrats",
+    "sorry",
+    "friendship"
    ],
-   "photo": "images/products/n6b1c7292-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7292-mxm5mgar15e.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c7293",
