@@ -1563,7 +1563,8 @@
   },
   {
    "k": "housewarming",
-   "l": "Housewarming"
+   "l": "Housewarming",
+   "hidden": false
   }
  ],
  "cats": [
