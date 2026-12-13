@@ -864,19 +864,21 @@
   {
    "id": "d6b1c5e8b",
    "added": 1797021299221,
-   "name": "Fairy Light Rose Basket",
-   "price": 3200,
+   "name": "Noir Luxe Men's Perfume & Snack Hamper",
+   "price": 8999,
    "was": 0,
-   "cat": "hamper",
-   "spec": "Satin roses with warm fairy lights",
-   "desc": "A basket of satin ribbon roses woven with soft battery fairy lights.",
+   "cat": "new-category",
+   "spec": "Men's hamper with two perfumes, pouch, snacks.",
+   "desc": "Elevate his birthday with the Noir Luxe Men's Perfume & Snack Hamper by Giftoria Atelier. Arranged in a wooden basket with gold-speckled black net and black satin roses, it features two J. perfumes (Janan & Zarar), an Outfitters black pouch, cold drinks, and assorted chips & snacks. Fully customizable—swap perfumes, snacks, or cards to match your budget.",
    "occ": [
     "birthday",
     "love",
     "justbecause"
    ],
-   "photo": "images/products/d6b1c5e8b-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e8b-mxm1v0gbr0t.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e8c",
