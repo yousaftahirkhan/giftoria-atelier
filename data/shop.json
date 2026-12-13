@@ -601,17 +601,19 @@
    "id": "d6b1c5e7c",
    "added": 1797021299206,
    "name": "Green & White Rose Bouquet",
-   "price": 1800,
+   "price": 3650,
    "was": 0,
    "cat": "bouquet",
-   "spec": "Green and white satin roses",
+   "spec": "Green and white satin roses with butterflies.",
    "desc": "Green and white satin ribbon roses for Independence Day, wrapped with a satin bow.",
    "occ": [
     "aug14",
     "ramadan"
    ],
-   "photo": "images/products/d6b1c5e7c-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e7c-mxlltk2fg02.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e7d",
@@ -1233,19 +1235,22 @@
   {
    "id": "n6b1c7290",
    "added": 1797026438177,
-   "name": "Sunshine Yellow Rose Bouquet",
-   "price": 2800,
+   "name": "Sunshine Tulip & Daisy Fuzzy Bouquet",
+   "price": 2799,
    "was": 0,
    "cat": "bouquet",
-   "spec": "Yellow satin roses",
-   "desc": "A bright bouquet of yellow satin ribbon roses to celebrate good news.",
+   "spec": "Handcrafted pipe cleaners sunflower and white tulip bouquet.",
+   "desc": "Brighten someone’s day with this handcrafted fuzzy-wire bouquet of sunflowers, white tulips, daisies, and curly green stems, wrapped in cream paper with a clear sleeve and yellow satin bow—an everlasting keepsake that never fades.\n• Customization: Flower colors, stem count, and wrapping shades can be customized.",
    "occ": [
-    "congrats",
     "graduation",
-    "getwell"
+    "getwell",
+    "congrats",
+    "friendship"
    ],
-   "photo": "images/products/n6b1c7290-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7290-mxlkvj2wdp9.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c7291",
