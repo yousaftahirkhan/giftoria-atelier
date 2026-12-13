@@ -830,17 +830,20 @@
   {
    "id": "d6b1c5e89",
    "added": 1797021299219,
-   "name": "Birthday Surprise Basket",
-   "price": 4500,
+   "name": "Turbo Toy Cars & Dairy Milk Bouquet",
+   "price": 4499,
    "was": 0,
-   "cat": "hamper",
-   "spec": "Roses, chocolates, a card and a small teddy",
-   "desc": "A gift basket with satin ribbon roses, chocolates, a birthday card and a small teddy.",
+   "cat": "bouquet",
+   "spec": "Handcrafted toy cars, Dairy Milk, and roses.",
+   "desc": "Make their birthday unforgettable with the Turbo Toy Cars & Dairy Milk Bouquet by Giftoria Atelier. Wrapped in peach-trimmed sheets with a satin bow, it pairs 12 mini toy cars, 6 Dairy Milk chocolates, and 3 everlasting satin roses—fully customizable to match your theme and budget.",
    "occ": [
-    "birthday"
+    "birthday",
+    "eid"
    ],
-   "photo": "images/products/d6b1c5e89-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e89-mxm09ej4jwg.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e8a",
@@ -1179,17 +1182,19 @@
   {
    "id": "n6b1c728c",
    "added": 1797026438173,
-   "name": "Navy Rose Bouquet for Dad",
+   "name": "Blue Satin Rose Bouquet for Dad",
    "price": 2800,
    "was": 0,
    "cat": "bouquet",
-   "spec": "Navy and white satin roses",
-   "desc": "A smart bouquet of navy and white satin ribbon roses, wrapped in grey paper.",
+   "spec": "Handcrafted royal blue satin roses for Dad.",
+   "desc": "Honor your hero with the Royal Blue Father's Day Rose Bouquet by Giftoria Atelier. Handcrafted with 7 everlasting royal blue satin roses, delicately lit with warm fairy lights, wrapped in white marble-patterned sheets, and finished with a navy organza bow. Fully customizable in rose count, color, and greeting card—a timeless keepsake for Father's Day, his birthday, or a heartfelt thank-you.",
    "occ": [
     "fathers"
    ],
-   "photo": "images/products/n6b1c728c-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c728c-mxm1nytimkv.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c728d",
@@ -1225,18 +1230,20 @@
   {
    "id": "n6b1c728f",
    "added": 1797026438176,
-   "name": "Single Lavender Rose Gift",
+   "name": "Violet Velvet Single Tulip Bouquet",
    "price": 650,
    "was": 0,
    "cat": "mini",
-   "spec": "One lavender satin rose",
-   "desc": "A single lavender satin ribbon rose, wrapped with a small bow. A simple, thoughtful gift.",
+   "spec": "Handcrafted purple pipe cleaner tulip single bouquet.",
+   "desc": "Share a sweet, everlasting gesture with the Violet Velvet Single Tulip Bouquet by Giftoria Atelier. Handcrafted from plush purple and green chenille stems, wrapped in chic white and clear \"LOVE\" sleeves, and finished with a purple satin ribbon bow. Fully customizable in your favorite tulip colors—ideal for birthdays, appreciation gifts, or add-on surprises.",
    "occ": [
-    "womens",
-    "thanks"
+    "thanks",
+    "womens"
    ],
-   "photo": "images/products/n6b1c728f-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c728f-mxm14gtkcxw.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c7290",
