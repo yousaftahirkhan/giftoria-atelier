@@ -566,18 +566,20 @@
   {
    "id": "d6b1c5e7a",
    "added": 1797021299204,
-   "name": "Ivory & Gold Nikah Bouquet",
-   "price": 4500,
+   "name": "Ivory Pearl Satin Rose Bouquet",
+   "price": 4199,
    "was": 0,
    "cat": "bouquet",
-   "spec": "Ivory satin roses with gold accents",
-   "desc": "An ivory and gold satin ribbon rose bouquet, made to be carried and kept after the nikah.",
+   "spec": "Handcrafted ivory satin roses with pearl net.",
+   "desc": "Handcrafted Ivory Pearl Satin Rose Bouquet by Giftoria Atelier, featuring everlasting cream-ivory satin roses wrapped in pearl-trimmed tulle and finished with a satin bow. A timeless, customizable keepsake for Nikkah ceremonies, bridal shoots, and milestone gifts.",
    "occ": [
-    "nikah",
-    "shaadi"
+    "shaadi",
+    "nikah"
    ],
-   "photo": "images/products/d6b1c5e7a-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e7a-mxlura9p2v6.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e7b",
@@ -636,20 +638,22 @@
   {
    "id": "d6b1c5e7e",
    "added": 1797021299208,
-   "name": "Chocolate Bouquet Box",
-   "price": 2800,
+   "name": "Snickers Chocolate Dumbbell",
+   "price": 7499,
    "was": 0,
    "cat": "choco",
-   "spec": "Chocolates with a satin rose topper",
-   "desc": "A round gift box of chocolates finished with a satin ribbon rose topper.",
+   "spec": "Handcrafted Snickers chocolate dumbbell with red ribbon.",
+   "desc": "Surprise kids, friends, or fitness lovers with the Snickers Chocolate Dumbbell by Giftoria Atelier. Handcrafted with 16 Snickers bars in a fun dumbbell shape and tied with a red satin bow, it’s fully customizable—swap in Dairy Milk, KitKat, or Mars to match your taste and budget.",
    "occ": [
     "birthday",
     "love",
     "thanks",
     "congrats"
    ],
-   "photo": "images/products/d6b1c5e7e-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e7e-mxlx0s9ievm.jpg",
+   "best": false,
+   "isNew": true,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e7f",
@@ -790,17 +794,19 @@
   {
    "id": "d6b1c5e87",
    "added": 1797021299217,
-   "name": "Birthday Rose & Balloon Basket",
-   "price": 3500,
+   "name": "Satin Rose & KitKat Birthday Cake",
+   "price": 6250,
    "was": 0,
    "cat": "hamper",
-   "spec": "Satin roses · mini balloon topper",
-   "desc": "A woven basket of satin ribbon roses with a small Happy Birthday balloon topper.",
+   "spec": "Handcrafted KitKat chocolate cake with satin roses.",
+   "desc": "Celebrate in style with the Crimson Rose & KitKat Birthday Cake by Giftoria Atelier. Handcrafted with 10–12 Nestlé 4-Finger KitKat bars wrapped around a cake base, topped with everlasting red satin ribbon roses, a white satin bow, and a Happy Birthday topper. Fully customizable—choose any occasion topper, rose color, or chocolate selection to match your budget and theme.",
    "occ": [
     "birthday"
    ],
-   "photo": "images/products/d6b1c5e87-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e87-mxlxgoimvbh.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e88",
@@ -1303,18 +1309,23 @@
   {
    "id": "n6b1c7294",
    "added": 1797026438181,
-   "name": "Farewell Mixed Rose Bouquet",
-   "price": 2600,
+   "name": "Pink Girly Makeup & Jewelry Bouquet",
+   "price": 6199,
    "was": 0,
    "cat": "bouquet",
-   "spec": "Mixed pastel satin roses",
-   "desc": "A bouquet of pastel satin ribbon roses to say goodbye and good luck.",
+   "spec": "Customized pink girly makeup, jewelry & accessories bouquet.",
+   "desc": "Delight her with the Pink Girly Makeup & Jewelry Bouquet by Giftoria Atelier. Wrapped in blush gold-trimmed Korean sheets with a satin bow, this curated arrangement pairs skincare, nail art, hair accessories, and sparkling jewelry into one unforgettable gift. Fully customizable—you can swap, add, or tailor any item and color theme to match your budget and occasion.",
    "occ": [
+    "birthday",
+    "eid",
+    "thanks",
     "farewell",
-    "thanks"
+    "friendship"
    ],
-   "photo": "images/products/n6b1c7294-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7294-mxlw5xuybjz.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c7295",
