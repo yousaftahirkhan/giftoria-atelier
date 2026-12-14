@@ -855,18 +855,22 @@
   {
    "id": "d6b1c5e8a",
    "added": 1797021299220,
-   "name": "Age Number Rose Box",
-   "price": 6500,
+   "name": "Luxury Floral Gift Hamper",
+   "price": 7799,
    "was": 0,
-   "cat": "box",
-   "spec": "Satin roses shaped as a number",
-   "desc": "Satin ribbon roses arranged in the shape of an age or year, for example 18 or 25. Please order at least 7 days ahead.",
+   "cat": "new-category",
+   "spec": "Floral wooden hamper with bag, bangles, beauty, chocolates.",
+   "desc": "Surprise someone special with this handcrafted wooden handle basket adorned with alternating blush pink and ivory satin ribbon roses, a gold-speckled pink net drape, and a satin bow. Thoughtfully curated inside with a classic black handbag, pearl-and-gold bangles, assorted chocolates, and beauty/fragrance treats.",
    "occ": [
     "birthday",
-    "anniversary"
+    "eid",
+    "anniversary",
+    "love"
    ],
-   "photo": "images/products/d6b1c5e8a-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e8a-mxniqzuqhz7.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e8b",
