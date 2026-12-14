@@ -1199,18 +1199,21 @@
   {
    "id": "n6b1c728b",
    "added": 1797026438172,
-   "name": "Crescent Moon Rose Box",
-   "price": 3400,
+   "name": "Buldak & Sweet Snack Bouquet",
+   "price": 3250,
    "was": 0,
-   "cat": "box",
-   "spec": "Satin roses with a gold crescent topper",
-   "desc": "A gift box of satin ribbon roses finished with a small gold crescent moon topper for Ramadan and Eid.",
+   "cat": "choco",
+   "spec": "Buldak noodles, Cheetos, Dairy Milk, jellies, & Cocomo.",
+   "desc": "Treat a snack lover to the Buldak & Sweet Snack Bouquet. Packed with two Samyang Carbonara Buldak noodles, three Flamin' Hot Cheetos, two Dairy Milk chocolates, Chili Mili and Watermelon jellies, and five Cocomo packs wrapped in pastel pink paper with a satin bow. Ideal for birthdays or casual surprises, snacks can be customized.",
    "occ": [
+    "birthday",
     "ramadan",
-    "eid"
+    "friendship"
    ],
-   "photo": "images/products/n6b1c728b-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c728b-mxn8gvn4b3j.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c728c",
