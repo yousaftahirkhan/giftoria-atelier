@@ -928,19 +928,23 @@
   {
    "id": "d6b1c5e8e",
    "added": 1797021299224,
-   "name": "Satin Rose Wall Hoop",
-   "price": 2200,
+   "name": "Pink Velvet Flower & Chocolate Bouquet",
+   "price": 2250,
    "was": 0,
-   "cat": "decor",
-   "spec": "Satin roses on a wooden hoop",
-   "desc": "Satin ribbon roses arranged on a wooden hoop for the wall, in colours of your choice.",
+   "cat": "bouquet",
+   "spec": "Handmade pipe-cleaner lily, tulips, daisies with chocolates.",
+   "desc": "Brighten their day with this handmade Pink Velvet Flower & Chocolate Bouquet. Featuring a fuzzy pink lily, two tulips, white daisies ,3 opus chocolates, and a greeting card in soft peach wrapping. Ideal for Mother's Day or birthdays, chocolates and cards are customizable.",
    "occ": [
+    "birthday",
+    "eid",
+    "mothers",
     "justbecause",
-    "baby",
-    "housewarming"
+    "womens"
    ],
-   "photo": "images/products/d6b1c5e8e-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e8e-mxn74rglx5r.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e8f",
