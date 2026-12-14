@@ -889,19 +889,21 @@
   {
    "id": "d6b1c5e8c",
    "added": 1797021299222,
-   "name": "Birthday Table Centrepiece",
-   "price": 2800,
+   "name": "Satin Rose Box",
+   "price": 2850,
    "was": 0,
    "cat": "decor",
-   "spec": "Satin rose arrangement for the table",
-   "desc": "A low satin ribbon rose arrangement for the cake or dinner table, kept afterwards as home decor.",
+   "spec": "Handmade maroon satin roses in a black hatbox.",
+   "desc": "Add timeless elegance to any space with the Crimson Satin Rose Box. Featuring handcrafted deep maroon satin roses arranged in a sleek round black box tied with a matching satin bow, it doubles as a romantic gift and a lasting table decor piece. Ideal for anniversaries, birthdays, or home styling, rose and box colors can be customized.",
    "occ": [
     "birthday",
     "anniversary",
     "housewarming"
    ],
-   "photo": "images/products/d6b1c5e8c-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e8c-mxnez63rodn.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e8d",
