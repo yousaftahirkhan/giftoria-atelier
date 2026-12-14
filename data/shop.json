@@ -1125,19 +1125,22 @@
   {
    "id": "k6b1c6a19",
    "added": 1797024275535,
-   "name": "Pearl Heart Rose Keychain",
-   "price": 499,
+   "name": "Eid Bangles & KitKat Gift Bouquet",
+   "price": 2099,
    "was": 0,
    "cat": "key",
-   "spec": "Satin rose with a pearl heart charm",
-   "desc": "A satin ribbon rose paired with a small pearl heart charm.",
+   "spec": "Eid bouquet with bangles, mehndi cone, KitKat.",
+   "desc": "Celebrate Chand Raat and Eid in festive style with this handcrafted gift bouquet featuring a crimson red and silver stone bangles set, a bridal mehndi cone wrapped in black and red ribbon, a Nestlé KitKat 2-finger bar, and a cute illustrated \"Eid Mubarak\" card. Wrapped in modern black-and-white Korean paper with a bold red satin bow.",
    "occ": [
+    "eid",
     "love",
-    "mothers",
-    "justbecause"
+    "justbecause",
+    "ramadan"
    ],
-   "photo": "images/products/k6b1c6a19-p2.jpg",
-   "sample": true
+   "photo": "images/products/k6b1c6a19-mxnnf27ab6t.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c7286",
