@@ -1240,18 +1240,26 @@
   {
    "id": "n6b1c728e",
    "added": 1797026438175,
-   "name": "Purple Rose Bouquet",
-   "price": 2200,
+   "name": "BMW Ferrero Rocher Steering Wheel Gift",
+   "price": 15199,
    "was": 0,
    "cat": "bouquet",
-   "spec": "Purple and lilac satin roses",
-   "desc": "A graceful bouquet of purple and lilac satin ribbon roses for the women who inspire us.",
+   "spec": "Handcrafted 35 piece Ferrero Rocher BMW steering wheel.",
+   "desc": "Surprise the car lover in your life with this BMW Ferrero Rocher Steering Wheel Gift. Handcrafted with 32 golden Ferrero Rocher chocolates around a central BMW logo on a sturdy white base, finished with crystal-clear wrap and a bold red satin bow. Ideal for birthdays or anniversaries, it can be customized with any car brand logo.  (BMW, Mercedes, Audi, Honda, Toyota).",
    "occ": [
-    "womens",
-    "justbecause"
+    "birthday",
+    "anniversary",
+    "graduation",
+    "love",
+    "thanks",
+    "justbecause",
+    "congrats",
+    "friendship"
    ],
-   "photo": "images/products/n6b1c728e-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c728e-mxn5kh6ip8y.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c728f",
