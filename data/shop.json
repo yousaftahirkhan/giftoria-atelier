@@ -1066,20 +1066,22 @@
   {
    "id": "k6b1c6a17",
    "added": 1797024275533,
-   "name": "Couple Rose Keychain Set",
-   "price": 799,
+   "name": "Golden Sunburst Satin Rose Bouquet",
+   "price": 2250,
    "was": 0,
-   "cat": "key",
-   "spec": "Two satin rose keychains, red and white",
-   "desc": "A matching pair of satin ribbon rose keychains, one red and one white, for two people.",
+   "cat": "bouquet",
+   "spec": "Handcrafted yellow satin rose bouquet with butterfly.",
+   "desc": "Brighten any celebration with this everlasting bouquet featuring 7 handcrafted yellow satin ribbon roses, accented with a delicate 3D gold butterfly topper. Wrapped in matte black gold-trimmed Korean floral paper and tied with a matching yellow satin bow, these blooms never wilt.",
    "occ": [
+    "birthday",
     "love",
-    "anniversary",
-    "valentine",
+    "getwell",
     "friendship"
    ],
-   "photo": "images/products/k6b1c6a17-p2.jpg",
-   "sample": true
+   "photo": "images/products/k6b1c6a17-mxni3672zj1.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "k6b1c6a18",
