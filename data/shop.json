@@ -1338,19 +1338,26 @@
   {
    "id": "n6b1c7293",
    "added": 1797026438180,
-   "name": "Red Rose in Glass Dome",
-   "price": 2900,
+   "name": "Beauty Luxe Hamper",
+   "price": 5199,
    "was": 0,
    "cat": "box",
-   "spec": "One satin rose under a glass dome",
-   "desc": "A single red satin ribbon rose under a glass dome on a wooden base, a forever rose.",
+   "spec": "Makeup, jewelry, hair accessories in wooden basket.",
+   "desc": "Treat her to the Ivory Beauty Luxe Hamper. Presented in a handcrafted wooden basket wrapped in beige net and ivory satin roses, this set includes Essence makeup, liquid blush, lip tint, a beauty blender, facial sheet mask, jewelry, satin scrunchies, and a trendy flower claw clip. Perfect for birthdays, Eid, or bridal favors, it is fully customizable to match your budget and preferences.",
    "occ": [
-    "sorry",
+    "birthday",
+    "eid",
+    "graduation",
     "love",
-    "valentine"
+    "teacher",
+    "congrats",
+    "sorry",
+    "friendship"
    ],
-   "photo": "images/products/n6b1c7293-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7293-mxn4xngvc95.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c7294",
