@@ -1100,17 +1100,22 @@
   {
    "id": "k6b1c6a18",
    "added": 1797024275534,
-   "name": "Graduation Cap Rose Keychain",
-   "price": 450,
+   "name": "Munchies & Chocolate Bouquet",
+   "price": 2850,
    "was": 0,
-   "cat": "key",
-   "spec": "Satin rose with a mini grad cap",
-   "desc": "A satin ribbon rose with a tiny graduation cap charm.",
+   "cat": "bouquet",
+   "spec": "Handcrafted snack bouquet with Lay's, chocolates, jellies.",
+   "desc": "Handcrafted pastel peach snack bouquet packed with 17 treats—Lay’s, Noms, Kurkure, Dairy Milk, Perk, Neon Crawlers jelly, biscuits, and heart chocolates—finished with a white satin bow.\nFull Customization: From wrapping colors to snacks and chocolates inside, everything can be customized to match your taste and budget.",
    "occ": [
-    "graduation"
+    "birthday",
+    "eid",
+    "love",
+    "friendship"
    ],
-   "photo": "images/products/k6b1c6a18-p2.jpg",
-   "sample": true
+   "photo": "images/products/k6b1c6a18-mxnmysu08pt.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "k6b1c6a19",
