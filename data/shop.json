@@ -1448,17 +1448,22 @@
   {
    "id": "n6b1c7297",
    "added": 1797026438184,
-   "name": "Friendship Keychain Pair",
+   "name": "Velvet Lavender Pipe Cleaner Bouquet",
    "price": 699,
    "was": 0,
-   "cat": "key",
-   "spec": "Two matching satin rose keychains",
-   "desc": "A matching pair of yellow satin ribbon rose keychains for best friends.",
+   "cat": "mini",
+   "spec": "Handcrafted purple pipe cleaner lavender mini bouquet.",
+   "desc": "Everlasting handcrafted lavender bouquet made from soft velvet pipe cleaners with a satin ribbon bow. Fully customizable in your preferred colors and bouquet size.",
    "occ": [
+    "getwell",
+    "teacher",
+    "sorry",
     "friendship"
    ],
-   "photo": "images/products/n6b1c7297-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7297-mxnhmur4qyu.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c7298",
