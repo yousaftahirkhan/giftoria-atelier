@@ -1202,18 +1202,22 @@
   {
    "id": "n6b1c728a",
    "added": 1797026438171,
-   "name": "Chand Raat Bangle & Rose Tray",
-   "price": 2600,
+   "name": "Lavender Luxe Bouquet",
+   "price": 3999,
    "was": 0,
-   "cat": "hamper",
-   "spec": "Glass bangles with satin roses",
-   "desc": "A festive tray of colourful glass bangles and satin ribbon roses for Chand Raat.",
+   "cat": "bouquet",
+   "spec": "Lilac beauty bouquet with jewelry, bangles, nails, mask.",
+   "desc": "Handcrafted lavender gift bouquet featuring a stone necklace set, drop earrings, pearl bangles, velvet hair bow, claw clip, Dr. Rashel sheet mask, press-on nails, and 3 handmade pipe-cleaner lavender stems. Fully customizable in colors, bangle size, and items to fit your budget.",
    "occ": [
-    "ramadan",
-    "eid"
+    "birthday",
+    "eid",
+    "love",
+    "ramadan"
    ],
-   "photo": "images/products/n6b1c728a-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c728a-mxnlueudbsz.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c728b",
