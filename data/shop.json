@@ -680,17 +680,21 @@
   {
    "id": "d6b1c5e80",
    "added": 1797021299210,
-   "name": "Mother's Rose & Chocolate Box",
-   "price": 3900,
+   "name": "Jhumka &Eidi Cash Bouquet",
+   "price": 1850,
    "was": 0,
-   "cat": "box",
-   "spec": "Satin roses with chocolates in a gift box",
-   "desc": "Satin ribbon roses and chocolates arranged in a lidded gift box, with a small card for your message.",
+   "cat": "mini",
+   "spec": "Jhumka bouquet with rolled cash.",
+   "desc": "Celebrate Eid in style with this charming mini bouquet featuring beaded pink jhumka earrings on an illustrated \"Eid Mubarak\" card, paired with rolled Eidi currency notes. Wrapped in rose-gold and pastel pink Korean paper with a champagne satin bow, it is fully customizable in jhumka colors, card message, Eidi cash amount, and wrapping shades.",
    "occ": [
-    "mothers"
+    "eid",
+    "ramadan",
+    "friendship"
    ],
-   "photo": "images/products/d6b1c5e80-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e80-mxnljtkgi13.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e81",
