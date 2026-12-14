@@ -1148,18 +1148,20 @@
   {
    "id": "n6b1c7288",
    "added": 1797026438169,
-   "name": "Baby Shower Rose Basket",
-   "price": 3800,
+   "name": "Kinder Joy Bouquet",
+   "price": 2550,
    "was": 0,
    "cat": "hamper",
-   "spec": "Pink or blue satin roses with baby treats",
-   "desc": "A woven basket of soft pink or baby blue satin ribbon roses with small baby treats, for the mother-to-be.",
+   "spec": "Handmade fuzzy lily, blossom, and two Kinder Joy eggs.",
+   "desc": "Delight someone special with the Blush Lily & Kinder Joy Bouquet. Handcrafted with a fuzzy pink-and-white lily, a matching five-petal blossom, and two Kinder Joy surprise eggs wrapped in pastel pink paper with a pearl-trimmed bow. Ideal for birthdays or kids' surprises, chocolates and colors can be customized.",
    "occ": [
-    "babyshower",
-    "baby"
+    "birthday",
+    "eid"
    ],
-   "photo": "images/products/n6b1c7288-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7288-mxn8vsde9u4.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c7289",
