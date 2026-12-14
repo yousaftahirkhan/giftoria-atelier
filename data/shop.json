@@ -1406,19 +1406,21 @@
   {
    "id": "n6b1c7295",
    "added": 1797026438182,
-   "name": "Desk Rose Pot",
-   "price": 1900,
+   "name": "Pink Lily Table Pot",
+   "price": 1250,
    "was": 0,
    "cat": "decor",
-   "spec": "Satin roses in a small ceramic pot",
-   "desc": "Satin ribbon roses in a small white ceramic pot, made to sit on a desk or shelf.",
+   "spec": "Handmade pipe cleaner pink lily in a brown ribbed table pot.",
+   "desc": "Brighten any study desk or side table with the Pink Lily Table Pot. Handcrafted from soft velvet stems with shaded pink petals, green leaves, and a brown ribbed pot, it is a lasting gift for birthdays, teachers, or home decor. Flower colors can be customized.",
    "occ": [
+    "teacher",
     "farewell",
-    "housewarming",
-    "teacher"
+    "housewarming"
    ],
-   "photo": "images/products/n6b1c7295-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7295-mxneqz126v0.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c7296",
