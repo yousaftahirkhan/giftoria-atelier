@@ -1037,19 +1037,21 @@
   {
    "id": "k6b1c6a15",
    "added": 1797024275531,
-   "name": "Initial & Rose Keychain",
-   "price": 499,
+   "name": "Lollipop Bouquet",
+   "price": 1850,
    "was": 0,
-   "cat": "key",
-   "spec": "Letter charm with a satin rose",
-   "desc": "A satin ribbon rose with a gold letter charm of your choice. Please send the letter with your order.",
+   "cat": "mini",
+   "spec": "Handcrafted bouquet with 20 assorted Chupa Chups.",
+   "desc": "Delight kids, friends, or sweet lovers with this playful bouquet packed with 20 assorted Chupa Chups lollipops in fruity and creamy flavors. Wrapped in crisp white, gold-bordered Korean floral paper and tied with a pastel pink gold-edged satin ribbon bow, it makes a fun, ready-to-gift surprise for birthdays and celebrations.",
    "occ": [
     "birthday",
     "love",
     "justbecause"
    ],
-   "photo": "images/products/k6b1c6a15-p2.jpg",
-   "sample": true
+   "photo": "images/products/k6b1c6a15-mxnjh28718d.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "k6b1c6a16",
