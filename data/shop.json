@@ -1160,18 +1160,21 @@
   {
    "id": "n6b1c7289",
    "added": 1797026438170,
-   "name": "Baby Booties Rose Bouquet",
-   "price": 2400,
+   "name": "Pastel Hijab Bouquet",
+   "price": 4950,
    "was": 0,
-   "cat": "mini",
-   "spec": "Small satin roses with knitted booties",
-   "desc": "A small bouquet of pastel satin ribbon roses with a pair of tiny knitted baby booties.",
+   "cat": "bouquet",
+   "spec": "Five pastel hijabs in white and gold wrapping.",
+   "desc": "Gift elegance with the Pastel Hijab Bouquet. Featuring five soft pastel hijabs tied with ivory satin bows, white roses, and a Happy Birthday topper in white gold-trimmed wrapping. Perfect for birthdays or Eid, colors and toppers can be customized.",
    "occ": [
-    "babyshower",
-    "baby"
+    "birthday",
+    "eid",
+    "womens"
    ],
-   "photo": "images/products/n6b1c7289-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7289-mxn6n73gemb.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c728a",
