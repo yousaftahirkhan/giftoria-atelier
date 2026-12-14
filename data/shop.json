@@ -1237,17 +1237,20 @@
   {
    "id": "n6b1c728d",
    "added": 1797026438174,
-   "name": "Father's Day Gift Basket",
-   "price": 4500,
+   "name": "Jewelry & Snacks Basket",
+   "price": 4599,
    "was": 0,
    "cat": "hamper",
-   "spec": "Satin roses, snacks and a tie",
-   "desc": "A gift basket for dad with navy satin ribbon roses, snacks and a neatly rolled tie.",
+   "spec": "Pearl bangles, jhumkas, Lay's, Cadbury Mini Fingers, & snack",
+   "desc": "Surprise her with the Festive Jhumka, Bangles & Treats Gift Basket. Wrapped in gold-polka net and ribbon, this wooden basket includes white pearl-and-gold bangles, gold jhumkas on an illustrated card, Lay's Masala, Cadbury Mini Fingers, cocomo and assorted snacks. Ideal for birthdays or Eid, items can be customized.",
    "occ": [
-    "fathers"
+    "eid",
+    "ramadan"
    ],
-   "photo": "images/products/n6b1c728d-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c728d-mxndtcp70vz.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c728e",
@@ -1256,8 +1259,8 @@
    "price": 15199,
    "was": 0,
    "cat": "choco",
-   "spec": "Handcrafted 35 piece Ferrero Rocher BMW steering wheel.",
-   "desc": "Surprise the car lover in your life with this BMW Ferrero Rocher Steering Wheel Gift. Handcrafted with 32 golden Ferrero Rocher chocolates around a central BMW logo on a sturdy white base, finished with crystal-clear wrap and a bold red satin bow. Ideal for birthdays or anniversaries, it can be customized with any car brand logo.  (BMW, Mercedes, Audi, Honda, Toyota).",
+   "spec": "Handcrafted 44 piece Ferrero Rocher BMW steering wheel.",
+   "desc": "Surprise the car lover in your life with this BMW Ferrero Rocher Steering Wheel Gift. Handcrafted with 44 golden Ferrero Rocher chocolates around a central BMW logo on a sturdy white base, finished with crystal-clear wrap and a bold red satin bow. Ideal for birthdays or anniversaries, it can be customized with any car brand logo.  (BMW, Mercedes, Audi, Honda, Toyota).",
    "occ": [
     "birthday",
     "anniversary",
