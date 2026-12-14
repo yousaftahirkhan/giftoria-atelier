@@ -622,20 +622,20 @@
   {
    "id": "d6b1c5e7d",
    "added": 1797021299207,
-   "name": "Money Bouquet with Seven Roses",
-   "price": 1500,
+   "name": "Spider-Man & Hot Wheels Tulip Bouquet",
+   "price": 2850,
    "was": 0,
-   "cat": "choco",
-   "spec": "7 satin roses · notes added by you",
-   "desc": "Seven satin ribbon roses with your own currency notes folded around them. The price covers the roses and making; the notes are added on top.",
+   "cat": "bouquet",
+   "spec": "Handcrafted Spider-Man tulip bouquet with Hot Wheels.",
+   "desc": "Surprise a car enthusiast or superhero fan with this handcrafted bouquet featuring 3 velvet pipe-cleaner Spider-Man tulips and an original die-cast Hot Wheels car. Wrapped in sleek matte black floral paper and finished with a navy blue satin ribbon bow, it’s a cool, everlasting gift for birthdays and special celebrations.",
    "occ": [
-    "eid",
     "birthday",
-    "graduation",
-    "ramadan"
+    "eid"
    ],
-   "photo": "images/products/d6b1c5e7d-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e7d-mxnl8gwd0mx.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e7e",
