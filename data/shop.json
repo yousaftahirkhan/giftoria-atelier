@@ -1064,18 +1064,23 @@
   {
    "id": "k6b1c6a16",
    "added": 1797024275532,
-   "name": "Pink Satin Bow Pearl Keychain",
-   "price": 375,
+   "name": "Love KitKat & Satin Rose Mini Bouquet",
+   "price": 2050,
    "was": 0,
-   "cat": "key",
-   "spec": "Pink satin bow · pearl chain",
-   "desc": "A soft pink satin bow on a pearl chain, for bags or keys.",
+   "cat": "mini",
+   "spec": "Handcrafted red satin rose bouquet with KitKat.",
+   "desc": "Surprise someone special with this sweet, minimalist bouquet featuring 2 handcrafted red satin ribbon roses, 2 Nestlé KitKat 2-finger bars, and 2 cute illustrated love cards. Wrapped in crisp white Korean floral paper and tied with a vibrant red satin bow, it’s a charming, ready-to-gift keepsake for anniversaries, birthdays, or romantic surprises.",
    "occ": [
-    "justbecause",
-    "birthday"
+    "birthday",
+    "anniversary",
+    "love",
+    "valentine",
+    "justbecause"
    ],
-   "photo": "images/products/k6b1c6a16-p2.jpg",
-   "sample": true
+   "photo": "images/products/k6b1c6a16-mxnn9f89mvh.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "k6b1c6a17",
