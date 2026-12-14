@@ -712,20 +712,21 @@
   {
    "id": "d6b1c5e82",
    "added": 1797021299212,
-   "name": "Single Rose Ring Box",
-   "price": 3500,
+   "name": "Engagement Ring Platte",
+   "price": 4950,
    "was": 0,
    "cat": "box",
-   "spec": "One satin rose in a clear acrylic box",
-   "desc": "A single satin ribbon rose in a clear acrylic box, with space for a ring. Made for proposals and special moments.",
+   "spec": "Personalized mirror ring platter with satin roses.",
+   "desc": "Handcrafted engagement mirror platter featuring a pearl border, five blush and ivory satin roses, two velvet ring boxes, and custom initials, date, and verse (78:8).\nCustom Colors: Fully customizable flower shades, mirror base (silver or gold), and text.\nSafe Packaging: Packed in a sturdy box with multi-layer bubble wrap for damage-free delivery.",
    "occ": [
-    "valentine",
+    "shaadi",
     "nikah",
-    "anniversary",
     "engagement"
    ],
-   "photo": "images/products/d6b1c5e82-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e82-mxnhdx758ni.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e83",
