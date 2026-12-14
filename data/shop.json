@@ -1441,18 +1441,22 @@
   {
    "id": "n6b1c7298",
    "added": 1797026438185,
-   "name": "Satin Rose Vase Arrangement",
-   "price": 3200,
+   "name": "LED Drift Heart Car Canvas",
+   "price": 3499,
    "was": 0,
    "cat": "decor",
-   "spec": "Satin roses in a glass vase",
-   "desc": "A lasting arrangement of blush and ivory satin ribbon roses in a clear glass vase.",
+   "spec": "Glowing cloud heart canvas with mini racing car.",
+   "desc": "Surprise the car lover in your life with this handmade LED Drift Heart Car Canvas. Featuring a black canvas with a fluffy glowing cloud heart, a red racing car, and \"You Make My Heart Race\" lettering, it makes a memorable gift for birthdays, anniversaries, cozy bedside decor.",
    "occ": [
-    "housewarming",
-    "mothers"
+    "birthday",
+    "anniversary",
+    "mothers",
+    "housewarming"
    ],
-   "photo": "images/products/n6b1c7298-p2.jpg",
-   "sample": true
+   "photo": "images/products/n6b1c7298-mxn60t3jn9c.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "n6b1c7299",
