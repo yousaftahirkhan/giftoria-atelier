@@ -790,17 +790,21 @@
   {
    "id": "d6b1c5e86",
    "added": 1797021299216,
-   "name": "Car Mirror Rose Hanger",
-   "price": 850,
+   "name": "Luxe Snack Basket",
+   "price": 5950,
    "was": 0,
-   "cat": "decor",
-   "spec": "Satin roses on a car mirror hanger",
-   "desc": "A small hanging piece of satin ribbon roses for the car mirror.",
+   "cat": "hamper",
+   "spec": "Handcrafted net snack basket with chocolates, Pringles.",
+   "desc": "Grand arched gift basket draped in gold-speckled white net with 2 handmade blush satin roses, loaded with 2 Pringles cans, Mini Oreos, 4 KitKats, 3 Dairy Milk chocolates, Heart Beats, and assorted Lay’s.\nFull Customization: Customize snacks, chocolates, ribbon colors, and message card to fit your budget.",
    "occ": [
+    "birthday",
+    "eid",
     "justbecause"
    ],
-   "photo": "images/products/d6b1c5e86-p2.jpg",
-   "sample": true
+   "photo": "images/products/d6b1c5e86-mxnm3c7j475.jpg",
+   "best": false,
+   "isNew": false,
+   "soldOut": false
   },
   {
    "id": "d6b1c5e87",
