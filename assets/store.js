@@ -243,7 +243,8 @@ function totals(){
   const shopPct=Math.min(100,Math.max(0,+S.shop.advancePct||0));
   const tot=base+del, pct=shopPct;
   const adv=pct>=100?tot:Math.ceil(tot*pct/100/10)*10;
-  return{sub,adds,addT,del,tot,pct,adv,rest:tot-adv};
+  const req=!!($("fUrgent")&&$("fUrgent").checked); /* urgent request: no payment until we confirm the date and any extra charge */
+  return{sub,adds,addT,del,tot,pct,adv,rest:tot-adv,req};
 }
 function renderCart(){
   cleanCart();const ids=Object.keys(cart);const n=ids.reduce((s,id)=>s+cart[id],0);
@@ -259,8 +260,8 @@ function renderCart(){
   $("tSub").textContent=rs(t.sub);$("tAddRow").hidden=!t.adds.length;$("tAdd").textContent=rs(t.addT);
   $("tDel").textContent="Paid to rider";$("tTot").textContent=rs(t.tot);
   renderCheckoutPay(t);
-  $("tAdvRow").hidden=!t.pct;$("tAdvLbl").textContent=t.pct>=100?"Due now (full payment)":`Advance due now (${t.pct}%)`;$("tAdv").textContent=rs(t.adv);
-  $("tRestRow").hidden=!(t.pct&&t.rest>0);$("tRest").textContent=rs(t.rest);
+  $("tAdvRow").hidden=!t.pct;$("tAdvLbl").textContent=t.req?"Due now":t.pct>=100?"Due now (full payment)":`Advance due now (${t.pct}%)`;$("tAdv").textContent=t.req?"Nothing yet":rs(t.adv);
+  $("tRestRow").hidden=!(t.pct&&t.rest>0)||t.req;$("tRest").textContent=rs(t.rest);
 }
 $("lines").addEventListener("click",e=>{const rm=e.target.closest("button[data-rm]");
   if(rm){const p=findP(rm.dataset.rm);delete cart[rm.dataset.rm];persist();refreshItem(rm.dataset.rm);toast((p?p.name:"Item")+" removed from cart");return}
@@ -275,7 +276,7 @@ function buildOrder(){
   const items=Object.entries(cart).map(([id,q])=>{const p=findP(id);return{name:p.name,qty:q,price:p.price}});
   t.adds.forEach(a=>items.push({name:"Add-on: "+a.name,qty:1,price:+a.price||0}));
   return {no,items,...t,proof:PROOF.state==="done"&&PROOF.no===no?PROOF.path:"",proofLater:PROOF.state==="skip",name:$("fName").value.trim(),phone:$("fPhone").value.trim(),city:S.shop.city||"Multan",
-    area:$("fArea").value==="Other"?"":$("fArea").value,addr:$("fAddr").value.trim(),need:$("fDate").value,needTxt:`${fmtDate($("fDate").value)}, ${$("fTime").value}${$("fUrgent").checked?" · Urgent":""}`,note:$("fUrgent").checked?`Urgent request: needed sooner than ${MIN_DAYS} days`:"",card:""};
+    area:$("fArea").value==="Other"?"":$("fArea").value,addr:$("fAddr").value.trim(),req:$("fUrgent").checked,need:$("fDate").value,needTxt:`${fmtDate($("fDate").value)}, ${$("fTime").value}${$("fUrgent").checked?" · Urgent":""}`,note:$("fUrgent").checked?`Urgent request: needed sooner than ${MIN_DAYS} days`:"",card:""};
 }
 /* The shop's super admin reads this exact message format back in (Orders → Add an order from WhatsApp). */
 function orderText(o){
@@ -283,7 +284,8 @@ function orderText(o){
   const L=[`*${S.shop.name} | New Order*`,`Order ID: *${o.no}*`,`Date: ${day}`,"","*Items*"];
   o.items.forEach(i=>L.push(`• ${i.name} × ${i.qty} — ${rs(i.price*i.qty)}`));
   L.push("",`*Total: ${rs(o.tot)}*`);
-  if(o.pct){
+  if(o.req)L.push("Payment: after you confirm my date and any extra charge");
+  else if(o.pct){
     if(o.pct>=100)L.push(`${o.proof?"Paid in full":"Full payment"}: ${rs(o.adv)}`);
     else L.push(`Advance${o.proof?" paid":""} (${o.pct}%): ${rs(o.adv)}`,`Remaining after the photo: ${rs(o.rest)}`);
     if(o.proof)L.push("Payment screenshot: uploaded with the order");else if(o.proofLater)L.push("Payment screenshot: I will send it in this chat");
@@ -316,16 +318,22 @@ function check(){
 function showPay(){
   const o=ORDER,part=o.pct>0&&o.pct<100,acc=payAccounts(S);
   $("cartTitle").textContent="Order "+o.no;
-  $("placedS").innerHTML=`Order ID <b>${esc(o.no)}</b>. Tap <b>Send</b> in WhatsApp so we receive your order.`;
+  $("placedT").textContent=o.req?"Thank you, your urgent request is ready":"Thank you, your order is placed";
+  $("placedS").innerHTML=`Order ID <b>${esc(o.no)}</b>. Tap <b>Send</b> in WhatsApp so we receive your ${o.req?"request":"order"}.`;
   $("receipt").innerHTML=`<div class="sub">Order ID</div><div class="ono">${esc(o.no)}</div><hr>
     ${o.items.map(i=>`<div class="r"><span>${esc(i.name)} × ${i.qty}</span><span>${rs(i.price*i.qty)}</span></div>`).join("")}
     <div class="r"><span>Delivery (inDrive)</span><span>Paid to rider</span></div><hr>
     <div class="r" style="font-weight:800"><span>Total</span><span>${rs(o.tot)}</span></div>
-    ${o.pct?(part?`<div class="r"><span>Advance (${o.pct}%)${o.proof?" · paid":""}</span><span>${rs(o.adv)}</span></div><div class="r sub"><span>Remaining, after you see the photo</span><span>${rs(o.rest)}</span></div>`
+    ${o.req?`<div class="r"><span>Payment</span><span>After we confirm</span></div>`:o.pct?(part?`<div class="r"><span>Advance (${o.pct}%)${o.proof?" · paid":""}</span><span>${rs(o.adv)}</span></div><div class="r sub"><span>Remaining, after you see the photo</span><span>${rs(o.rest)}</span></div>`
       :`<div class="r"><span>${o.proof?"Paid in full":"Full payment"}</span><span>${rs(o.adv)}</span></div>`):""}
     <div class="r sub"><span>${esc(o.name)} · ${esc(o.phone)}</span><span>${esc(o.area||o.city)}</span></div>
     ${o.need?`<div class="r sub"><span>Needed by</span><span>${esc(o.needTxt||fmtDate(o.need))}</span></div>`:""}`;
   const steps=[];
+  if(o.req){steps.push(["We confirm your urgent request","On WhatsApp: whether we can make it by your date, and any extra charge."],
+      ["You pay",acc.length?"Send the payment and the screenshot in the same WhatsApp chat.":"We send our payment details on WhatsApp."],
+      ["We make it by hand","Every piece is made to order for you."],["Delivered to your door","An inDrive rider brings it to you. You pay the rider's fare."]);
+    $("nextSteps").innerHTML=steps.map(([b,t])=>`<li><b>${esc(b)}</b><span>${esc(t)}</span></li>`).join("");
+    $("accts").hidden=true;$("accts").innerHTML="";$("waBtn").href=waLink(o);setStep("pay");setMsg("msg2","");return}
   if(o.pct&&!o.proof&&acc.length)steps.push(["Send your payment screenshot",`Pay ${rs(o.adv)} to one of the accounts below and send the screenshot in our WhatsApp chat.`]);
   if(o.pct)steps.push(["We check your payment","Then we confirm your order on WhatsApp."]);
   steps.push(["We make it by hand",part?"When it is ready, we send you a photo of it.":"Every piece is made to order for you."]);
@@ -342,12 +350,16 @@ function showPay(){
    can open WhatsApp straight away. It is saved privately for the super admin under a draft order ID. */
 let DRAFT_NO=null,PROOF={state:"none"},proofSeq=0;
 const draftNo=()=>DRAFT_NO||(DRAFT_NO=makeOrderNo(S.shop.name));
-const proofNeeded=t=>!!(t.pct&&payAccounts(S).length);
+const proofNeeded=t=>!!(t.pct&&!t.req&&payAccounts(S).length);
 const ICON_OK=`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`;
 const ICON_IMG=`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>`;
 function renderCheckoutPay(t){
   const acc=payAccounts(S),part=t.pct>0&&t.pct<100;
   $("checkoutPay").hidden=!t.pct;if(!t.pct)return;
+  if(t.req){$("cpTitle").textContent="No payment yet";$("cpAmt").textContent="";
+    $("cpNote").innerHTML="This is an urgent request. We will first confirm on WhatsApp whether we can make it by your date, and any extra charge. You pay only after that.";
+    $("cpAccts").innerHTML="";$("proofBox").hidden=true;
+    $("cpAssure").innerHTML=["Nothing to pay until we confirm.","If we cannot make it by your date, you owe nothing."].map(x=>`<li>${ICON_OK}<span>${x}</span></li>`).join("");return}
   $("cpTitle").textContent=part?`Pay ${t.pct}% advance now`:"Pay in full now";
   $("cpAmt").textContent=rs(t.adv);
   $("cpNote").innerHTML=(acc.length?`Send <b>${rs(t.adv)}</b> to any one account below, then upload the screenshot.`:"We will send our payment details on WhatsApp.")
@@ -423,7 +435,7 @@ function setLead(){const u=$("fUrgent").checked,first=dayFrom(MIN_DAYS);
   $("fDate").min=u?dayFrom(0):first;$("urgentNote").hidden=!u;
   $("leadDate").textContent=new Date(first+"T00:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"});
   if(!u&&$("fDate").value&&$("fDate").value<first)$("fDate").value=""}
-$("fUrgent").onchange=setLead;setLead();
+$("fUrgent").onchange=()=>{setLead();if(S)renderCart()};setLead();
 $("checkoutBtn").onclick=()=>{if(!Object.keys(cart).length){setMsg("msg","Please add an item to your cart.",true);return}setStep("details");setTimeout(()=>$("fName").focus(),50)};
 $("toCartBtn").onclick=()=>setStep("cart");
 const openCart=()=>{if(STEP!=="pay")setStep("cart");show($("drawer"))};
