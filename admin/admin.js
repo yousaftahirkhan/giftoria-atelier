@@ -536,7 +536,7 @@ function orderCard(o) {
   const [lbl, cls] = refundDue(o) ? ["Refund due", "s-ready"] : STATUS[o.status] || [o.status, ""], isNew = !!SEEN && !SEEN.has(o.no) && ACTIVE.includes(o.status), urgent = isUrgent(o), r = o.rider, act = ACTIVE.includes(o.status);
   const items = (o.items || []).map(i => `<li><span>${esc(i.name)} <span class="q">× ${i.qty}</span></span><span>${rs(i.price * i.qty)}</span></li>`).join("");
   return `<article class="ocard${isNew ? " is-new" : ""}" data-no="${esc(o.no)}" data-s="${esc(o.status)}">
-  <header class="oc-h"><div class="oc-id"><b class="no">${esc(o.no)}</b>${isNew ? `<span class="tag t-new">New</span>` : ""}<span class="tag">${o.source === "website" ? "Website" : "WhatsApp"}</span>${urgent ? `<span class="tag t-urgent">Urgent</span>` : ""}</div>
+  <header class="oc-h"><div class="oc-id"><b class="no">${esc(o.no)}</b>${isNew ? `<span class="tag t-new">New</span>` : ""}<span class="tag">${o.source === "website" ? "Website" : "WhatsApp"}</span>${urgent || /urgent/i.test(o.needTxt || "") ? `<span class="tag t-urgent">${/urgent/i.test(o.needTxt || "") ? "Urgent request" : "Urgent"}</span>` : ""}</div>
     <div class="oc-meta"><span class="pill ${cls}">${esc(lbl)}</span><time data-at="${+o.at || 0}" title="${esc(fullTime(o.at))}">${ago(o.at)}</time></div></header>
   ${stepsHtml(o)}
   <div class="oc-grid">

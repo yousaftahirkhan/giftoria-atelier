@@ -389,3 +389,6 @@ footer .logo b{font-size:32px;color:var(--bg)}
 [data-look="midnight"] .cart-float:hover{background:#E6B9C6}
 [data-look="midnight"] .placed,[data-look="midnight"] .proof-row.done{color:#261E21}
 [data-look="midnight"] .badge.best{color:#1E1A1C}
+.lead-note{font-size:13px}.lead-note b{color:var(--ink);font-weight:600}
+.form label.urgent-opt{grid-template-columns:auto 1fr;font-weight:600}.urgent-opt input{accent-color:var(--rose)}
+.urgent-opt small{display:block;font-weight:400;color:var(--muted);font-size:12.5px}

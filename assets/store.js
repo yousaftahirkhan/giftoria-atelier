@@ -275,7 +275,7 @@ function buildOrder(){
   const items=Object.entries(cart).map(([id,q])=>{const p=findP(id);return{name:p.name,qty:q,price:p.price}});
   t.adds.forEach(a=>items.push({name:"Add-on: "+a.name,qty:1,price:+a.price||0}));
   return {no,items,...t,proof:PROOF.state==="done"&&PROOF.no===no?PROOF.path:"",proofLater:PROOF.state==="skip",name:$("fName").value.trim(),phone:$("fPhone").value.trim(),city:S.shop.city||"Multan",
-    area:$("fArea").value==="Other"?"":$("fArea").value,addr:$("fAddr").value.trim(),need:$("fDate").value,needTxt:`${fmtDate($("fDate").value)}, ${$("fTime").value}`,note:"",card:""};
+    area:$("fArea").value==="Other"?"":$("fArea").value,addr:$("fAddr").value.trim(),need:$("fDate").value,needTxt:`${fmtDate($("fDate").value)}, ${$("fTime").value}${$("fUrgent").checked?" · Urgent":""}`,note:$("fUrgent").checked?`Urgent request: needed sooner than ${MIN_DAYS} days`:"",card:""};
 }
 /* The shop's super admin reads this exact message format back in (Orders → Add an order from WhatsApp). */
 function orderText(o){
@@ -303,6 +303,8 @@ function check(){
   if($("fPhone").value.replace(/\D/g,"").length<10)return "Please enter a valid phone number, e.g. 0312 3456789.";
   if(!$("fArea").value)return "Please select your area.";
   if(!$("fDate").value)return "Please choose the date you need it.";
+  if(!$("fUrgent").checked&&$("fDate").value<dayFrom(MIN_DAYS))return `Orders need at least ${MIN_DAYS} days. Choose a later date, or tick "I need it sooner" to send an urgent request.`;
+  if($("fDate").value<dayFrom(0))return "Please choose a date from today onwards.";
   if(!$("fAddr").value.trim())return "Please enter your delivery address.";
   const t=totals();
   if(proofNeeded(t)){
@@ -414,7 +416,14 @@ function setStep(s){STEP=s;
   $("checkoutBtn").hidden=s!=="cart";$("confirmBtn").hidden=s!=="details";$("confirmNote").hidden=s!=="details";setMsg("msg","");$("cartTotals").classList.toggle("compact",s==="details");
   const b=$("drawer").querySelector(s==="details"?"#detailsStep":"#cartStep");if(b)b.scrollTop=0}
 function backToCart(){setStep("cart")}
-{const t=new Date(),p=n=>String(n).padStart(2,"0");$("fDate").min=`${t.getFullYear()}-${p(t.getMonth()+1)}-${p(t.getDate())}`}
+/* Orders need MIN_DAYS to make; an urgent request opens the earlier dates and is confirmed on WhatsApp. */
+const MIN_DAYS=5,isoDay=t=>{const p=n=>String(n).padStart(2,"0");return `${t.getFullYear()}-${p(t.getMonth()+1)}-${p(t.getDate())}`};
+const dayFrom=n=>{const t=new Date();t.setHours(0,0,0,0);t.setDate(t.getDate()+n);return isoDay(t)};
+function setLead(){const u=$("fUrgent").checked,first=dayFrom(MIN_DAYS);
+  $("fDate").min=u?dayFrom(0):first;$("urgentNote").hidden=!u;
+  $("leadDate").textContent=new Date(first+"T00:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"});
+  if(!u&&$("fDate").value&&$("fDate").value<first)$("fDate").value=""}
+$("fUrgent").onchange=setLead;setLead();
 $("checkoutBtn").onclick=()=>{if(!Object.keys(cart).length){setMsg("msg","Please add an item to your cart.",true);return}setStep("details");setTimeout(()=>$("fName").focus(),50)};
 $("toCartBtn").onclick=()=>setStep("cart");
 const openCart=()=>{if(STEP!=="pay")setStep("cart");show($("drawer"))};
