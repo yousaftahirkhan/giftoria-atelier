@@ -38,7 +38,8 @@
    {
     "method": "Easypaisa",
     "title": "Yousaf Tahir Khan",
-    "number": "0317 6926757"
+    "number": "0317 6926757",
+    "active": false
    },
    {
     "method": "MCB Bank",
